@@ -1,0 +1,1001 @@
+movieId,Director,Budget,Cumulative Worldwide Gross,Runtime,Title
+1301,Fred M. Wilcox,$1;900;000 (estimated),$900,1h 38m(98 min),Запретная планета
+1300,Lasse Hallström,None,$8;349;284,1h 41m(101 min),Моя собачья жизнь
+1299,Roland Joffé,$14;400;000 (estimated),$34;700;291,2h 21m(141 min),Поля смерти
+1298,Alan Parker,£12;000;000 (estimated),$22;278;867,1h 35m(95 min),Пинк Флойд: Стена
+1297,Martha Coolidge,$8;000;000 (estimated),$12;952;019,1h 48m(108 min),Настоящие гении
+1296,James Ivory,$3;000;000 (estimated),$24;543;084,1h 57m(117 min),Комната с видом
+1295,Philip Kaufman,$17;000;000 (estimated),$10;006;806,2h 51m(171 min),Невыносимая лёгкость бытия
+1293,Richard Attenborough,$22;000;000 (estimated),$52;768;419,3h 11m(191 min),Ганди
+1292,Hal Ashby,None,$30;179;435,2h 10m(130 min),Будучи там
+1291,Steven Spielberg,$48;000;000 (estimated),$474;171;806,2h 7m(127 min),Индиана Джонс и последний крестовый поход
+1290,Howard Deutch,None,$18;553;948,1h 35m(95 min),Чудеса своего рода
+1289,Godfrey Reggio,None,$1;728;699,1h 26m(86 min),Кояанискатси
+1288,Rob Reiner,$2;500;000 (estimated),$5;972;717,1h 22m(82 min),Это - Spinal Tap
+1287,William Wyler,$15;000;000 (estimated),$74;442;231,3h 32m(212 min),Бен-Гур
+1286,Jeannot Szwarc,$5;100;000 (estimated),$9;709;597,1h 43m(103 min),Где-то во времени
+1285,Michael Lehmann,$3;000;000 (estimated),$1;168;250,1h 43m(103 min),Смертельное влечение
+1284,Howard Hawks,$250;000 (estimated),$53;556,1h 54m(114 min),Глубокий сон
+1283,Fred Zinnemann,$730;000 (estimated),$217,1h 25m(85 min),Ровно в полдень
+1282,James Algar; Samuel Armstrong; Ford Beebe Jr.,$2;280;000 (estimated),$76;415;382,2h 4m(124 min),Фантазия
+1281,Charles Chaplin,$2;000;000 (estimated),$972;212,2h 5m(125 min),Великий диктатор
+1280,Yimou Zhang,None,$2;603;061,2h 5m(125 min),Подними красный фонарь
+1279,Jim Jarmusch,$3;500;000 (estimated),$2;113;387,2h 9m(129 min),Ночь на Земле
+1278,Mel Brooks,$2;800;000 (estimated),$86;278;631,1h 46m(106 min),Молодой Франкенштейн
+1277,Jean-Paul Rappeneau,FRF 100;000;000 (estimated),$5;822;041,2h 17m(137 min),Сирано де Бержерак
+1276,Stuart Rosenberg,$3;200;000 (estimated),$1;887,2h 7m(127 min),Хладнокровный Люк
+1275,Russell Mulcahy,$16;000;000 (estimated),$5;902;508,1h 56m(116 min),Горец
+1274,Katsuhiro Ôtomo,¥1;100;000;000 (estimated),$3;406;700,2h 4m(124 min),Акира
+1273,Jim Jarmusch,$1;100;000 (estimated),$1;529;206,1h 47m(107 min),Вне закона
+1272,Franklin J. Schaffner,$12;000;000 (estimated),$61;749;765,2h 52m(172 min),Паттон
+1271,Jon Avnet,$11;000;000 (estimated),$119;418;501,2h 10m(130 min),Жареные зеленые помидоры
+1270,Robert Zemeckis,$19;000;000 (estimated),$385;053;307,1h 56m(116 min),Назад в будущее
+1269,Frank Capra,$1;164;000 (estimated),None,1h 58m(118 min),Мышьяк и старые кружева
+1268,Allan Moyle,None,$11;541;758,1h 42m(102 min),Прибавьте громкость
+1267,John Frankenheimer,$2;200;000 (estimated),$2;757;256,2h 6m(126 min),Маньчжурский кандидат
+1266,Clint Eastwood,$14;400;000 (estimated),$159;167;799,2h 10m(130 min),Непрощенный
+1265,Harold Ramis,$14;600;000 (estimated),$71;108;778,1h 41m(101 min),День сурка
+1264,Jean-Jacques Beineix,None,$183;425,1h 57m(117 min),Дива
+1263,Michael Cimino,$15;000;000 (estimated),$49;080;312,3h 3m(183 min),Охотник на оленей
+1262,John Sturges,$4;000;000 (estimated),$232;707,2h 52m(172 min),Большой побег
+1261,Sam Raimi,$3;600;000 (estimated),$5;932;279,1h 24m(84 min),Зловещие мертвецы 2
+1260,Fritz Lang,None,$35;566,1h 57m(117 min),М убийца
+1259,Rob Reiner,$8;000;000 (estimated),$53;525;035,1h 29m(89 min),Останься со мной
+1258,Stanley Kubrick,$19;000;000 (estimated),$47;970;919,2h 26m(146 min),Сияние
+1257,Savage Steve Holland,None,$10;297;601,1h 37m(97 min),Уж лучше умереть
+1256,Leo McCarey,None,$106;318,1h 9m(69 min),Duck Soup
+1255,Peter Jackson,NZ$200;000 (estimated),None,1h 31m(91 min),Плохой вкус
+1254,John Huston,$3;000;000 (estimated),$5;014;124,2h 6m(126 min),Сокровища Сьерра Мадре
+1253,Robert Wise,$1;200;000 (estimated),$651,1h 32m(92 min),День; когда остановилась Земля
+1252,Roman Polanski,$6;000;000 (estimated),$29;232;347,2h 10m(130 min),Китайский квартал
+1251,Federico Fellini,None,$412;713,2h 18m(138 min),Восемь с половиной
+1250,David Lean,$3;000;000 (estimated),$27;201;366,2h 41m(161 min),Мост через реку Квай
+1249,Luc Besson,FRF 50;000;000 (estimated),$5;018;604,1h 57m(117 min),Её звали Никита
+1248,Orson Welles,$829;000 (estimated),$2;285;063,1h 35m(95 min),Печать зла
+1247,Mike Nichols,$3;000;000 (estimated),$105;018;402,1h 46m(106 min),The Graduate
+1246,Peter Weir,$16;400;000 (estimated),$235;860;116,2h 8m(128 min),Общество мёртвых поэтов
+1245,Joel Coen; Ethan Coen,$14;000;000 (estimated),$5;080;409,1h 55m(115 min),Перекресток Миллера
+1244,Woody Allen,$9;000;000 (estimated),$40;194;067,1h 36m(96 min),Манхэттен
+1243,Tom Stoppard,None,$739;104,1h 57m(117 min),Розенкранц и Гильденстерн мертвы
+1242,Edward Zwick,$18;000;000 (estimated),$26;979;166,2h 2m(122 min),Доблесть
+1241,Peter Jackson,$3;000;000 (estimated),$242;623,1h 44m(104 min),Живая мертвечина
+1240,James Cameron,$6;400;000 (estimated),$78;371;200,1h 47m(107 min),Терминатор
+1238,Bill Forsyth,£3;000;000 (estimated),$6;008;891,1h 51m(111 min),Местный герой
+1237,Ingmar Bergman,$150;000 (estimated),$312;104,1h 36m(96 min),Седьмая печать
+1236,Hal Hartley,$700;000 (estimated),$357;400,1h 47m(107 min),Доверься
+1235,Hal Ashby,$1;200;000 (estimated),$4;535,1h 31m(91 min),Гарольд и Мод
+1234,George Roy Hill,$5;500;000 (estimated),$156;000;000,2h 9m(129 min),Афера
+1233,Wolfgang Petersen,DEM 32;000;000 (estimated),$11;489;051,2h 29m(149 min),Подводная лодка
+1232,Andrei Tarkovsky,RUR 1;000;000 (estimated),$454;388,2h 42m(162 min),Сталкер
+1231,Philip Kaufman,$27;000;000 (estimated),$21;192;315,3h 13m(193 min),Парни что надо
+1230,Woody Allen,$4;000;000 (estimated),$38;289;445,1h 33m(93 min),Annie Hall
+1228,Martin Scorsese,$18;000;000 (estimated),$23;406;558,2h 9m(129 min),Бешеный бык
+1227,Sergio Leone,$30;000;000 (estimated),$5;476;126,3h 49m(229 min),Однажды в Америке
+1226,John Ford,$1;750;000 (estimated),None,2h 9m(129 min),Тихий человек
+1225,Milos Forman,$18;000;000 (estimated),$52;268;382,2h 40m(160 min),Амадей
+1224,Kenneth Branagh,$9;000;000 (estimated),$10;161;211,2h 17m(137 min),Генрих V: Битва при Азенкуре
+1223,Nick Park,None,$80;758,23m,Уоллес и Громит: Великий выходной
+1222,Stanley Kubrick,$30;000;000 (estimated),$50;875;563,1h 56m(116 min),Цельнометаллическая оболочка
+1221,Francis Ford Coppola,$13;000;000 (estimated),$48;105;107,3h 22m(202 min),Крёстный отец 2
+1220,John Landis,$27;500;000 (estimated),$115;229;890,2h 13m(133 min),Братья Блюз
+1219,Alfred Hitchcock,$806;947 (estimated),$32;253;778,1h 49m(109 min),Психо
+1218,John Woo,None,$2;340;425,1h 51m(111 min),Наёмный убийца
+1217,Akira Kurosawa,$11;500;000 (estimated),$4;388;625,2h 40m(160 min),Ран
+1216,Luc Besson,FRF 80;000;000 (estimated),$3;992;246,2h 48m(168 min),Голубая бездна
+1215,Sam Raimi,$11;000;000 (estimated),$11;521;123,1h 21m(81 min),Зловещие мертвецы 3: Армия тьмы
+1214,Ridley Scott,$11;000;000 (estimated),$109;102;567,1h 57m(117 min),Чужой
+1213,Martin Scorsese,$25;000;000 (estimated),$47;072;327,2h 25m(145 min),Славные парни
+1212,Carol Reed,None,$1;423;967,1h 44m(104 min),Третий человек
+1211,Wim Wenders,None,$3;548;590,2h 8m(128 min),Небо над Берлином
+1210,Richard Marquand,$32;500;000 (estimated),$482;466;382,2h 11m(131 min),Звёздные войны. Эпизод 6: Возвращение джедая
+1209,Sergio Leone,$5;000;000 (estimated),$5;435;312,2h 46m(166 min),Однажды на Диком Западе
+1208,Francis Ford Coppola,$31;500;000 (estimated),$105;164;751,2h 27m(147 min),Апокалипсис сегодня
+1207,Robert Mulligan,$2;000;000 (estimated),$602;810,2h 9m(129 min),Убить пересмешника
+1206,Stanley Kubrick,$2;200;000 (estimated),$27;035;204,2h 16m(136 min),Заводной апельсин
+1204,David Lean,$15;000;000 (estimated),$45;995;357,3h 47m(227 min),Лоуренс Аравийский
+1203,Sidney Lumet,$350;000 (estimated),$2;945,1h 36m(96 min),12 рaзгневанных мужчин
+1202,Bruce Robinson,£1;100;000 (estimated),$2;435;737,1h 47m(107 min),Уитнэйл и Я
+1201,Sergio Leone,$1;200;000 (estimated),$25;268;344,2h 41m(161 min),Хороший; плохой; злой
+1200,James Cameron,$18;500;000 (estimated),$131;060;248,2h 17m(137 min),Чужой 2
+1199,Terry Gilliam,$15;000;000 (estimated),$9;953;708,2h 12m(132 min),Бразилия
+1198,Steven Spielberg,$18;000;000 (estimated),$389;925;971,1h 55m(115 min),Индиана Джонс: В поисках утраченного ковчега
+1197,Rob Reiner,$16;000;000 (estimated),$30;994;960,1h 38m(98 min),Принцесса-невеста
+1196,Irvin Kershner,$18;000;000 (estimated),$550;016;086,2h 4m(124 min),Звёздные войны. Эпизод 5: Империя наносит ответный удар
+1194,Lou Adler; Tommy Chong,$2;000;000 (estimated),$44;364;244,1h 26m(86 min),Укуренные
+1193,Milos Forman,$3;000;000 (estimated),$109;116;594,2h 13m(133 min),Пролетая над гнездом кукушки
+1192,Jennie Livingston,$500;000 (estimated),$3;906;006,1h 18m(78 min),Париж горит
+1191,Alek Keshishian,$4;500;000 (estimated),$29;012;935,2h(120 min),Madonna: Truth or Dare
+1190,Pedro Almodóvar,None,$4;089;145,1h 41m(101 min),Átame!
+1189,Errol Morris,None,$1;209;846,1h 41m(101 min),The Thin Blue Line
+1188,Baz Luhrmann,A$3;000;000 (estimated),$11;761;791,1h 34m(94 min),Танцы без правил
+1187,John Sayles,$3;330;000 (estimated),$4;814;619,2h 15m(135 min),Рыба страсти
+1186,Steven Soderbergh,$1;200;000 (estimated),$24;742;453,1h 40m(100 min),Секс; ложь и видео
+1185,Jim Sheridan,£600;000 (estimated),$14;743;391,1h 43m(103 min),Моя левая нога
+1184,Gabriele Salvatores,None,$4;532;791,1h 36m(96 min),Mediterraneo
+1183,Anthony Minghella,$27;000;000 (estimated),$231;976;425,2h 42m(162 min),Английский пациент
+1180,Peter Chelsom,None,$4;313;473,1h 53m(113 min),Услышь мою песню
+1179,Stephen Frears,None,$13;446;769,1h 50m(110 min),The Grifters
+1178,Stanley Kubrick,$935;000 (estimated),$8;290,1h 28m(88 min),Тропы славы
+1177,Mike Newell,None,$13;200;170,1h 35m(95 min),Enchanted April
+1176,Krzysztof Kieslowski,None,$2;175;939,1h 38m(98 min),Двойная жизнь Вероники
+1175,Marc Caro; Jean-Pierre Jeunet,FRF 24;000;000 (estimated),$1;804;142,1h 39m(99 min),Деликатесы
+1173,Peter Greenaway,None,$8;527;316,2h 4m(124 min),Повар; вор; его жена и её любовник
+1172,Giuseppe Tornatore,$5;000;000 (estimated),$13;502;484,2h 54m(174 min),Новый кинотеатр «Парадизо»
+1171,Tim Robbins,$3;900;000 (estimated),$4;479;470,1h 42m(102 min),Боб Робертс
+1170,Phillip Rhee,None,None,1h 30m(90 min),Лучшие из лучших 3
+1167,Garry Marshall,$22;000;000 (estimated),$7;138;523,1h 52m(112 min),Дорогой Боженька
+1163,Martine Dugowson,None,None,2h 8m(128 min),Мина Танненбаум
+1162,Peter Medak,None,None,2h 34m(154 min),The Ruling Class
+1161,Volker Schlöndorff,None,$7;469,2h 22m(142 min),Die Blechtrommel
+1156,Vittorio De Sica,None,None,1h 24m(84 min),I bambini ci guardano
+1151,Jan Svankmajer,None,$2;117;923,1h 37m(97 min),Урок Фауста
+1150,Daniel Vigne,None,$3;723;036,1h 52m(112 min),Le retour de Martin Guerre
+1148,Nick Park,None,None,30m,Уоллес и Громит: Неправильные штаны
+1147,Leon Gast,None,$2;789;985,1h 28m(88 min),Когда мы были королями
+1144,Susan Warms Dryfoos,None,$50;605,1h 26m(86 min),The Line King: The Al Hirschfeld Story
+1140,Michael Ray Rhodes,None,None,1h 50m(110 min),Entertaining Angels: The Dorothy Day Story
+1137,Rick Castro; Bruce LaBruce,None,None,1h 19m(79 min),Белый хастлер
+1136,Terry Gilliam; Terry Jones,£229;575 (estimated),$2;934;737,1h 31m(91 min),Монти Пайтон и священный Грааль
+1135,Howard Zieff,$9;500;000 (estimated),$69;847;348,1h 49m(109 min),Рядовой Бенджамин
+1132,Claude Berri,None,$3;940;542,1h 53m(113 min),Манон с источника
+1131,Claude Berri,None,$4;940;939,2h(120 min),Жан де Флоретт
+1130,Joe Dante,$1;000;000 (estimated),$17;985;893,1h 31m(91 min),Вой
+1129,John Carpenter,$6;000;000 (estimated),$25;276;664,1h 39m(99 min),Побег из Нью-Йорка
+1128,John Carpenter,$1;100;000 (estimated),$21;448;830,1h 29m(89 min),The Fog
+1127,James Cameron,$70;000;000 (estimated),$90;520;202,2h 20m(140 min),The Abyss
+1126,Ate de Jong,$6;788;000 (estimated),$13;884;358,1h 43m(103 min),Drop Dead Fred
+1125,Blake Edwards,$5;000;000 (estimated),$41;833;683,1h 53m(113 min),Возвращение Розовой пантеры
+1124,Mark Rydell,$7;500;000 (estimated),$119;285;810,1h 49m(109 min),On Golden Pond
+1123,R.J. Cutler; David Van Taylor,None,$134;485,1h 45m(105 min),A Perfect Candidate
+1121,Rich Wilkes,None,$15;134,1h 40m(100 min),Блеск славы
+1120,Milos Forman,$36;000;000 (estimated),$20;300;385,2h 10m(130 min),Народ против Ларри Флинта
+1119,Peter Cohn,None,$38;268,1h 30m(90 min),Алкаши
+1117,Jaco Van Dormael,FRF 25;000;000 (estimated),$33;031;984,1h 58m(118 min),День восьмой
+1116,Benoît Jacquot,None,$230;049,1h 30m(90 min),Одинокая девушка
+1114,Abel Ferrara,$12;500;000 (estimated),$1;227;553,1h 39m(99 min),Похороны
+1112,Alan Taylor,None,$365;284,1h 32m(92 min),Город хулиганов
+1111,Claude Nuridsany; Marie Pérennou,CHF 5;000;000 (estimated),$1;433;210,1h 20m(80 min),Микрокосмос
+1107,Erik Burke,None,None,1h 24m(84 min),Loser
+1105,Greg Spence,None,None,1h 25m(85 min),Дети кукурузы 4: Сбор урожая
+1104,Elia Kazan,$1;800;000 (estimated),$55;437,2h 2m(122 min),Трамвай «Желание»
+1103,Nicholas Ray,$1;500;000 (estimated),$221;263,1h 51m(111 min),Rebel Without a Cause
+1101,Tony Scott,$15;000;000 (estimated),$357;288;178,1h 49m(109 min),Лучший стрелок
+1100,Tony Scott,$60;000;000 (estimated),$157;920;733,1h 47m(107 min),Days of Thunder
+1099,Edwin L. Marin,None,None,1h 9m(69 min),Рождественский гимн
+1097,Steven Spielberg,$10;500;000 (estimated),$797;307;407,1h 55m(115 min),E.T. the Extra-Terrestrial
+1096,Alan J. Pakula,$12;000;000 (estimated),$30;036;166,2h 30m(150 min),Выбор Софи
+1095,James Foley,$12;500;000 (estimated),$10;726;612,1h 40m(100 min),Гленгарри Глен Росс (Американцы)
+1094,Neil Jordan,£2;300;000 (estimated),$62;549;086,1h 52m(112 min),Жестокая игра
+1093,Oliver Stone,$38;000;000 (estimated),$34;516;808,2h 20m(140 min),The Doors
+1092,Paul Verhoeven,$49;000;000 (estimated),$352;927;224,2h 7m(127 min),Основной инстинкт
+1091,Ted Kotcheff,None,$30;218;387,1h 37m(97 min),Weekend at Bernie's
+1090,Oliver Stone,$6;000;000 (estimated),$138;546;255,2h(120 min),Взвод
+1089,Quentin Tarantino,$1;200;000 (estimated),$2;940;735,1h 39m(99 min),Бешеные псы
+1088,Emile Ardolino,$6;000;000 (estimated),$214;577;242,1h 40m(100 min),Грязные танцы
+1086,Alfred Hitchcock,$1;400;000 (estimated),$45;313,1h 45m(105 min),В случае убийства набирайте «М»
+1085,John Sturges; Fred Zinnemann,$5;000;000 (estimated),$67;740,1h 26m(86 min),The Old Man and the Sea
+1084,Arthur Penn,$2;500;000 (estimated),$2;560,1h 51m(111 min),Бонни и Клайд
+1083,Blake Edwards,$12;000;000 (estimated),None,2h 40m(160 min),The Great Race
+1082,Michael Ritchie,$1;500;000 (estimated),None,1h 50m(110 min),The Candidate
+1081,Blake Edwards,None,$28;229;440,2h 14m(134 min),Виктор/Виктория
+1080,Terry Jones,$4;000;000 (estimated),$20;833;252,1h 34m(94 min),Житие Брайана по Монти Пайтон
+1079,Charles Crichton; John Cleese,$7;500;000 (estimated),$62;493;712,1h 48m(108 min),Рыбка по имени Ванда
+1078,Woody Allen,$2;000;000 (estimated),$136;200,1h 22m(82 min),Bananas
+1077,Woody Allen,$2;000;000 (estimated),$18;344;868,1h 29m(89 min),Sleeper
+1076,Jack Clayton,£430;000 (estimated),$30;411,1h 40m(100 min),The Innocents
+1073,Mel Stuart,$3;000;000 (estimated),$687;741,1h 40m(100 min),Вилли Вонка и шоколадная фабрика
+1068,Edward Dmytryk,$250;000 (estimated),None,1h 26m(86 min),Crossfire
+1066,Mark Sandrich,$991;000 (estimated),$6;662,1h 49m(109 min),Shall We Dance
+1064,Tad Stones,None,None,1h 21m(81 min),Аладдин и король разбойников
+1061,Barry Levinson,$44;000;000 (estimated),$165;615;285,2h 27m(147 min),Спящие
+1060,Doug Liman,$200;000 (estimated),$4;555;020,1h 36m(96 min),Тусовщики
+1059,Baz Luhrmann,$14;500;000 (estimated),$147;554;998,2h(120 min),Ромео + Джульетта
+1057,Woody Allen,$20;000;000 (estimated),$9;759;200,1h 41m(101 min),Все говорят; что я люблю тебя
+1056,Michael Winterbottom,$7;000;000 (estimated),$409;144,2h 3m(123 min),Джуд
+1055,George P. Cosmatos,$45;000;000 (estimated),$2;312;463,1h 43m(103 min),Теневой заговор
+1054,Spike Lee,$2;400;000 (estimated),$5;754;249,2h(120 min),Садись в автобус
+1053,John McNaughton,None,$22;891,1h 41m(101 min),Нормальная жизнь
+1051,Steve Buscemi,$1;300;000 (estimated),$749;741,1h 35m(95 min),Истина в вине
+1050,Al Pacino,None,$1;408;575,1h 52m(112 min),B поисках Ричарда
+1049,Stephen Hopkins,$55;000;000 (estimated),$38;619;959,1h 50m(110 min),Призрак и Тьма
+1047,Renny Harlin,$65;000;000 (estimated),$89;456;761,2h 1m(121 min),Долгий поцелуй на ночь
+1046,Hettie Macdonald,None,$2;176;488,1h 30m(90 min),Красота
+1043,Michael Pressman,None,$4;189;233,1h 33m(93 min),Джиллиан на день рождения
+1042,Tom Hanks,$26;000;000 (estimated),$34;585;416,1h 48m(108 min),То; что ты делаешь
+1041,Mike Leigh,$4;500;000 (estimated),$13;417;292,2h 16m(136 min),Тайны и ложь
+1040,Christopher Hampton,$7;000;000 (estimated),$106;606,1h 35m(95 min),Секретный агент
+1037,Brett Leonard,$10;000;000 (estimated),$32;100;816,1h 48m(108 min),Газонокосильщик
+1036,John McTiernan,$28;000;000 (estimated),$143;651;650,2h 12m(132 min),Крепкий орешек
+1035,Robert Wise,$8;200;000 (estimated),$161;104;117,2h 54m(174 min),Звуки музыки
+1034,Matthew Bright,$3;000;000 (estimated),$295;493,1h 44m(104 min),Шоссе
+1033,Ted Berman; Richard Rich; Art Stevens,$12;000;000 (estimated),$63;456;988,1h 23m(83 min),Лис и пёс
+1032,Clyde Geronimi; Wilfred Jackson; Hamilton Luske,$3;000;000 (estimated),$1;246,1h 15m(75 min),Алиса в Стране чудес
+1031,Robert Stevenson; Ward Kimball,$20;000;000 (estimated),$844,1h 57m(117 min),Bedknobs and Broomsticks
+1030,Don Chaffey,$10;000;000 (estimated),$39;588;000,2h 8m(128 min),Pete's Dragon
+1029,Samuel Armstrong; Norman Ferguson; Wilfred Jackson,$950;000 (estimated),$112;581,1h 4m(64 min),Дамбо
+1028,Robert Stevenson,$6;000;000 (estimated),$103;127;195,2h 19m(139 min),Мэри Поппинс
+1027,Kevin Reynolds,$48;000;000 (estimated),$390;493;908,2h 23m(143 min),Робин Гуд: Принц воров
+1025,Wolfgang Reitherman; Clyde Geronimi; David Hand,$3;000;000 (estimated),$12;000;000,1h 19m(79 min),Меч в камне
+1024,Norman Ferguson; Clyde Geronimi; Jack Kinney,None,None,1h 11m(71 min),Три кабальеро
+1023,Wolfgang Reitherman; Ben Sharpsteen,None,None,25m,Winnie the Pooh and the Blustery Day
+1022,Clyde Geronimi; Wilfred Jackson; Hamilton Luske,$2;900;000 (estimated),$96;384;592,1h 14m(74 min),Золушка
+1021,William Dear,$24;000;000 (estimated),$50;236;831,1h 42m(102 min),Ангелы у кромки поля
+1020,Jon Turteltaub,$14;000;000 (estimated),$154;856;263,1h 38m(98 min),Крутые виражи
+1019,Richard Fleischer,$9;000;000 (estimated),$746,2h 7m(127 min),20000 лье под водой
+1018,Robert Stevenson,None,None,1h 56m(116 min),That Darn Cat!
+1017,Ken Annakin,$5;000;000 (estimated),$40;359;745,2h 6m(126 min),Swiss Family Robinson
+1016,Charles Barton,None,None,1h 44m(104 min),The Shaggy Dog
+1015,Duwayne Dunham,None,$41;833;324,1h 24m(84 min),Дорога домой: Невероятное путешествие
+1014,David Swift,None,None,2h 14m(134 min),Pollyanna
+1013,David Swift,None,$29;650;385,2h 9m(129 min),The Parent Trap
+1012,Robert Stevenson,None,$91,1h 23m(83 min),Old Yeller
+1011,Robert Stevenson,None,$38;229;000,1h 28m(88 min),Herbie Rides Again
+1010,Robert Stevenson,None,$51;264;022,1h 48m(108 min),The Love Bug
+1009,John Hough,None,$20;000;000,1h 37m(97 min),Escape to Witch Mountain
+1008,Norman Foster,None,None,1h 33m(93 min),Davy Crockett: King of the Wild Frontier
+1007,Norman Tokar,None,$36;853;000,1h 40m(100 min),The Apple Dumpling Gang
+1006,James Foley,$50;000;000 (estimated),$22;540;359,1h 53m(113 min),Камера
+1005,Robert Lieberman,None,$22;955;097,1h 44m(104 min),Могучие утята 3
+1004,John Gray,$45;000;000 (estimated),$20;351;264,1h 31m(91 min),Мерцающий
+1003,Michael Apted,$38;000;000 (estimated),$17;380;126,1h 58m(118 min),Крайние меры
+999,John Herzfeld,None,$11;132;210,1h 44m(104 min),Два дня в долине
+998,F. Gary Gray,$9;000;000 (estimated),$41;590;886,2h 3m(123 min),Вызов
+996,Walter Hill,$67;000;000 (estimated),$47;267;001,1h 41m(101 min),Герой - одиночка
+994,Campbell Scott; Stanley Tucci,$4;100;000 (estimated),$12;009;094,1h 49m(109 min),Большая ночь
+993,Matthew Broderick,None,$195;170,1h 59m(119 min),Бесконечность
+991,Neil Jordan,$25;000;000 (estimated),$11;136;590,2h 13m(133 min),Майкл Коллинз
+990,Ringo Lam,$25;000;000 (estimated),$14;502;483,1h 41m(101 min),Максимальный риск
+988,Allison Anders,$5;000;000 (estimated),$660;313,1h 56m(116 min),Утеха сердца моего
+987,Lance Young,None,$294;064,1h 43m(103 min),Блаженство
+986,Carroll Ballard,$22;000;000 (estimated),$25;143;818,1h 47m(107 min),Летите домой
+984,Richard Schenkman,None,None,1h 39m(99 min),Причуды любви
+982,Joshua Logan,None,None,1h 55m(115 min),Picnic
+981,Darrell Roodt,None,$5;406;742,1h 35m(95 min),Опасная земля
+979,Thaddeus O'Sullivan,None,$40;374,1h 25m(85 min),Ничего личного
+976,Frank Borzage,$799;520 (estimated),None,1h 20m(80 min),Прощай; оружие
+973,Frank Capra,None,None,2h 15m(135 min),Познакомьтесь с Джоном Доу
+971,Richard Brooks,$3;000;000 (estimated),$1;872,1h 48m(108 min),Кошка на раскалённой крыше
+970,John Huston,$1;000;000 (estimated),None,1h 29m(89 min),Beat the Devil
+969,John Huston,$1;000;000 (estimated),$46;305,1h 45m(105 min),Африканская королева
+968,George A. Romero,$114;000 (estimated),$238;101,1h 36m(96 min),Night of the Living Dead
+965,Alfred Hitchcock,£50;000 (estimated),$54;096,1h 26m(86 min),The 39 Steps
+963,Henry Koster,$2;873;000 (estimated),None,1h 42m(102 min),The Inspector General
+961,John Cromwell,None,None,1h 42m(102 min),Little Lord Fauntleroy
+959,John Cromwell,$403;000 (estimated),None,1h 23m(83 min),Of Human Bondage
+956,George Stevens,None,None,1h 59m(119 min),Penny Serenade
+955,Howard Hawks,$1;073;000 (estimated),$13;489,1h 42m(102 min),Bringing Up Baby
+954,Frank Capra,$1;900;000 (estimated),$146;123,2h 9m(129 min),Мистер Смит едет в Вашингтон
+953,Frank Capra,$3;180;000 (estimated),$10;635;987,2h 10m(130 min),Эта замечательная жизнь
+952,Michael Anderson; John Farrow,$6;000;000 (estimated),$42;009;549,2h 47m(167 min),Around the World in Eighty Days
+951,Howard Hawks,None,$330,1h 32m(92 min),His Girl Friday
+950,W.S. Van Dyke,$226;408 (estimated),None,1h 31m(91 min),The Thin Man
+949,Elia Kazan,None,$49;834,1h 58m(118 min),East of Eden
+948,George Stevens,$5;400;000 (estimated),$32;857;066,3h 21m(201 min),Giant
+947,Gregory La Cava,$656;000 (estimated),None,1h 34m(94 min),My Man Godfrey
+946,Ernst Lubitsch,None,$4;578;000,1h 39m(99 min),Быть или не быть
+945,Mark Sandrich,$609;000 (estimated),$14;174,1h 41m(101 min),Top Hat
+944,Frank Capra,$4;000;000 (estimated),None,2h 12m(132 min),Lost Horizon
+943,Joseph L. Mankiewicz,None,$29;545,1h 44m(104 min),The Ghost and Mrs. Muir
+942,Otto Preminger; Rouben Mamoulian,$1;020;000 (estimated),$1;356,1h 28m(88 min),Лора
+941,Rouben Mamoulian,$1;000;000 (estimated),$10;248,1h 34m(94 min),The Mark of Zorro
+940,Michael Curtiz; William Keighley,$1;900;000 (estimated),$5;742,1h 42m(102 min),The Adventures of Robin Hood
+938,Vincente Minnelli; Charles Walters,$3;319;355 (estimated),$789,1h 55m(115 min),Жижи
+937,Billy Wilder,$2;100;000 (estimated),$718,2h 10m(130 min),Love in the Afternoon
+936,Ernst Lubitsch,$1;365;000 (estimated),$2;477,1h 50m(110 min),Ниночка
+935,Vincente Minnelli,$2;169;120 (estimated),$15;009,1h 52m(112 min),The Band Wagon
+934,Vincente Minnelli,None,$89,1h 32m(92 min),Father of the Bride
+933,Alfred Hitchcock,$2;500;000 (estimated),$7;117,1h 46m(106 min),To Catch a Thief
+932,Leo McCarey,None,$3;873;965,1h 55m(115 min),An Affair to Remember
+931,Alfred Hitchcock,$1;696;377 (estimated),$19;288,1h 51m(111 min),Spellbound
+930,Alfred Hitchcock,$2;000;000 (estimated),$117;330,1h 42m(102 min),Notorious
+929,Alfred Hitchcock,$1;500;000 (estimated),$782,2h(120 min),Foreign Correspondent
+928,Alfred Hitchcock,$1;288;000 (estimated),$113;328,2h 10m(130 min),Ребекка
+927,George Cukor,$1;688;000 (estimated),$16;161,2h 13m(133 min),The Women
+926,Joseph L. Mankiewicz,$1;400;000 (estimated),$156;988,2h 18m(138 min),Всё о Еве
+924,Stanley Kubrick,$12;000;000 (estimated),$67;930;994,2h 29m(149 min),2001 год: Космическая одиссея
+923,Orson Welles,$839;727 (estimated),$1;711;106,1h 59m(119 min),Гражданин Кейн
+922,Billy Wilder,$1;752;000 (estimated),$312;751,1h 50m(110 min),Сансет бульвар
+921,Richard Benjamin,$7;900;000 (estimated),$20;123;620,1h 32m(92 min),My Favorite Year
+920,Victor Fleming,$3;977;000 (estimated),$402;382;193,3h 58m(238 min),Унесённые ветром
+919,Victor Fleming; George Cukor; Norman Taurog,$2;777;000 (estimated),$25;637;669,1h 42m(102 min),Волшебник страны Оз
+918,Vincente Minnelli,$1;700;000 (estimated),$502;844,1h 53m(113 min),Встреть меня в Сент-Луисе
+917,Walter Lang; William A. Seiter,$1;000;000 (estimated),None,1h 33m(93 min),The Little Princess
+916,William Wyler,$1;500;000 (estimated),$159;335,1h 58m(118 min),Римские каникулы
+915,Billy Wilder,$2;238;813 (estimated),$4;742,1h 53m(113 min),Сабрина
+914,George Cukor,$17;000;000 (estimated),$72;685;970,2h 50m(170 min),Моя прекрасная леди
+913,John Huston,$375;000 (estimated),$41;740,1h 40m(100 min),The Maltese Falcon
+912,Michael Curtiz,$950;000 (estimated),$4;732;250,1h 42m(102 min),Касабланка
+911,Stanley Donen,$3;000;000 (estimated),$175;119,1h 53m(113 min),Шарада
+910,Billy Wilder,$2;883;848 (estimated),$210;972,2h 1m(121 min),В джазе только девушки
+909,Billy Wilder,$3;000;000 (estimated),$18;783;770,2h 5m(125 min),Квартира
+908,Alfred Hitchcock,$3;101;000 (estimated),$198;390,2h 16m(136 min),На север через северо-запад
+907,Mark Sandrich,$520;000 (estimated),$6;879,1h 47m(107 min),Веселый развод
+906,George Cukor,None,$2;391,1h 54m(114 min),Gaslight
+905,Frank Capra,$325;000 (estimated),$16;993,1h 45m(105 min),Это случилось однажды ночью
+904,Alfred Hitchcock,$1;000;000 (estimated),$37;906;812,1h 52m(112 min),Окно во двор
+903,Alfred Hitchcock,$2;479;000 (estimated),$7;974;114,2h 8m(128 min),Головокружение
+902,Blake Edwards,$2;500;000 (estimated),$601;301,1h 55m(115 min),Завтрак у «Тиффани»
+901,Stanley Donen,$3;000;000 (estimated),$1;669,1h 43m(103 min),Забавная мордашка
+900,Vincente Minnelli,$2;723;903 (estimated),$275;077,1h 54m(114 min),Американец в Париже
+899,Stanley Donen; Gene Kelly,$2;540;800 (estimated),$2;104;880,1h 43m(103 min),Поющие под дождём
+898,George Cukor,$944;000 (estimated),$416;362,1h 52m(112 min),Филадельфийская история
+897,Sam Wood,$3;000;000 (estimated),None,2h 50m(170 min),For Whom the Bell Tolls
+896,André Téchiné,None,$807;775,1h 50m(110 min),Дикий тростник
+893,Keith Gordon,$6;000;000 (estimated),$403;701,1h 54m(114 min),Мать-тьма
+892,Trevor Nunn,$5;000;000 (estimated),$588;621,2h 14m(134 min),Двенадцатая ночь или что угодно
+891,Joe Chappelle,$5;000;000 (estimated),$15;116;634,1h 27m(87 min),Хэллоуин 6: Проклятие Майкла Майерса
+889,Theo van Gogh,None,None,1h 27m(87 min),06
+888,Roy Allen Smith,None,None,1h 11m(71 min),Земля до начала времен: В поисках воды
+886,Ernest R. Dickerson,$25;000;000 (estimated),$22;611;954,1h 24m(84 min),Пуленепробиваемый
+885,Norman Jewison,$30;000;000 (estimated),$4;357;406,1h 50m(110 min),Богус
+882,David Koepp,$8;000;000 (estimated),$3;622;979,1h 34m(94 min),Эффект спускового курка
+881,David Mickey Evans,None,$26;491;793,1h 41m(101 min),Первый ребенок страны
+880,John Frankenheimer; Richard Stanley,$40;000;000 (estimated),$49;627;779,1h 36m(96 min),Остров доктора Моро
+879,Peter Hyams,$40;000;000 (estimated),$33;956;608,1h 50m(110 min),Реликт
+876,Stanley Tong,None,None,1h 44m(104 min),Супер полицейский 2
+875,Izidore K. Musallam,None,None,1h 23m(83 min),Нечего терять
+870,Christopher Cain,$53;000;000 (estimated),$19;745;922,1h 34m(94 min),На рыбалку
+869,Robert Altman,$19;000;000 (estimated),$1;356;828,1h 56m(116 min),Канзас Сити
+867,Arthur Hiller,$17;000;000 (estimated),$3;325;651,1h 29m(89 min),Автостоянка
+866,Lana Wachowski; Lilly Wachowski,$4;500;000 (estimated),$3;803;441,1h 49m(109 min),Связь
+861,Stanley Tong,$900;000 (estimated),$16;270;600,1h 36m(96 min),Полицейская история 3: Суперполицейский
+858,Francis Ford Coppola,$6;000;000 (estimated),$250;342;198,2h 55m(175 min),Крёстный отец
+852,Ron Shelton,$45;000;000 (estimated),$53;854;588,2h 15m(135 min),Жестяной кубок
+851,Julian Schnabel,$3;300;000 (estimated),$3;046;785,1h 47m(107 min),Баския
+849,John Carpenter,$50;000;000 (estimated),$25;477;365,1h 41m(101 min),Побег из Лос-Анджелеса
+848,Lee David Zlotoff,$6;000;000 (estimated),$12;658;486,1h 57m(117 min),Гриль-бар 'Порох'
+842,Gilbert Adler,$13;000;000 (estimated),$5;781;045,1h 27m(87 min),Байки из склепа: Кровавый бордель
+841,Georges Franju,None,$62;793,1h 30m(90 min),Les yeux sans visage
+840,Harry Winer,None,$7;032;782,1h 48m(108 min),Домашний арест
+839,Tim Pope,$13;000;000 (estimated),$17;917;287,1h 24m(84 min),Ворон: Город ангелов
+838,Douglas McGrath,$6;000;000 (estimated),$22;231;658,2h(120 min),Эмма
+837,Danny DeVito,$36;000;000 (estimated),$33;463;422,1h 38m(98 min),Матильда
+836,Andrew Davis,$50;000;000 (estimated),$60;209;334,1h 47m(107 min),Цепная реакция
+835,Annette Haywood-Carter,None,$269;300,1h 42m(102 min),Ложный огонь
+833,Hart Bochner,None,$21;302;121,1h 26m(86 min),Учитель и чудовища
+832,Ron Howard,$80;000;000 (estimated),$309;492;681,2h 1m(121 min),Выкуп
+830,Hugh Wilson,$26;000;000 (estimated),$181;489;203,1h 43m(103 min),Клуб первых жён
+829,John Payson,$13;000;000 (estimated),$4;619;014,1h 20m(80 min),Квартирка Джо
+828,Steve Barron,$25;000;000 (estimated),$15;094;530,1h 36m(96 min),Приключения Пиноккио
+824,Peter Sehr,None,None,2h 19m(139 min),Kaspar Hauser
+823,Éric Rohmer,None,$7;077,1h 26m(86 min),La collectionneuse
+818,Arlene Sanford,$12;000;000 (estimated),$21;440;752,1h 30m(90 min),Семейка Брэди 2
+813,Howard Franklin,$30;000;000 (estimated),$8;315;693,1h 33m(93 min),Больше; чем жизнь
+810,Paul Michael Glaser,$20;000;000 (estimated),$18;937;262,1h 33m(93 min),Джинна вызывали?
+809,Kevin Hooks,$25;000;000 (estimated),$17;193;231,1h 38m(98 min),Беглецы
+808,Fraser C. Heston,$23;000;000 (estimated),$11;829;959,1h 49m(109 min),Аляска
+806,Michael Corrente,None,$665;450,1h 28m(88 min),Американский бизон
+805,Joel Schumacher,$40;000;000 (estimated),$152;266;007,2h 29m(149 min),Время убивать
+804,Edward Burns,$3;500;000 (estimated),$9;538;948,1h 36m(96 min),Только она единственная
+803,Nicole Holofcener,$1;000;000 (estimated),$1;287;480,1h 26m(86 min),Гуляют; болтают
+802,Jon Turteltaub,$32;000;000 (estimated),$152;036;382,2h 3m(123 min),Феномен
+801,Bronwen Hughes,$12;000;000 (estimated),$26;570;048,1h 40m(100 min),Шпионка Хэрриэт
+800,John Sayles,$5;000;000 (estimated),$12;421;583,2h 15m(135 min),Звезда шерифа
+799,Peter Jackson,$30;000;000 (estimated),$29;359;216,1h 50m(110 min),Страшилы
+798,Rob Cohen,$80;000;000 (estimated),$159;212;469,1h 54m(114 min),Дневной свет
+795,Alexandre Rockwell,None,$18;112,1h 42m(102 min),Тот; кто влюблен
+791,Yale Strom,None,None,1h 25m(85 min),The Last Klezmer: Leopold Kozlowski; His Life and Music
+790,Lucian Pintilie,None,None,1h 22m(82 min),Незабываемое лето
+788,Tom Shadyac,$54;000;000 (estimated),$273;961;019,1h 35m(95 min),Чокнутый профессор
+786,Chuck Russell,$100;000;000 (estimated),$242;295;562,1h 55m(115 min),Стиратель
+785,Bobby Farrelly; Peter Farrelly,$27;000;000 (estimated),$25;023;434,1h 54m(114 min),Заводила
+784,Ben Stiller,$47;000;000 (estimated),$102;825;796,1h 36m(96 min),Кабельщик
+783,Gary Trousdale; Kirk Wise,$100;000;000 (estimated),$325;338;851,1h 31m(91 min),Горбун из Нотр-Дама
+782,Tony Scott,$55;000;000 (estimated),$18;626;419,1h 56m(116 min),Фанат
+781,Bernardo Bertolucci,$10;000;000 (estimated),$5;038;076,1h 58m(118 min),Ускользающая красота
+780,Roland Emmerich,$75;000;000 (estimated),$817;400;891,2h 25m(145 min),День независимости
+779,Scott Winant,$23;000;000 (estimated),$3;525;125,1h 53m(113 min),Ускользающий идеал
+778,Danny Boyle,£1;500;000 (estimated),$16;992;984,1h 33m(93 min),На игле
+775,Federico Fellini; Louis Malle; Roger Vadim,None,None,2h 1m(121 min),Histoires extraordinaires
+773,Djibril Diop Mambéty,None,$180,1h 25m(85 min),Touki bouki
+766,Mary Harron,None,$1;875;527,1h 43m(103 min),Я стреляла в Энди Уорхола
+765,Francis Ford Coppola,$45;000;000 (estimated),$58;620;973,1h 53m(113 min),Джек
+764,James Mangold,None,$941;414,1h 45m(105 min),Тяжелый
+762,Andrew Bergman,$40;000;000 (estimated),$113;309;743,1h 55m(115 min),Стриптиз
+761,Simon Wincer,$45;000;000 (estimated),$17;330;678,1h 40m(100 min),Фантом
+760,Joseph Vilsmaier,DEM 20;000;000 (estimated),$152;972,2h 14m(134 min),Сталинград
+759,Freida Lee Mock,None,$62;186,1h 45m(105 min),Maya Lin: A Strong Clear Vision
+757,Wong Kar-Wai,HK$40;000;000 (estimated),$2;009;694,1h 40m(100 min),Прах времен
+750,Stanley Kubrick,$1;800;000 (estimated),$9;669;969,1h 35m(95 min),Доктор Стрейнджлав; или Как я научился не волноваться и полюбил атомную бомбу
+748,David Twohy,$25;000;000 (estimated),$14;063;331,1h 55m(115 min),Прибытие
+747,John Landis,$25;000;000 (estimated),$2;491;989,1h 34m(94 min),Семейка придурков
+745,Nick Park,None,$20;909,31m,Уоллес и Громит: Выбрить наголо
+743,Rick Friedberg,$18;000;000 (estimated),$26;960;191,1h 21m(81 min),Неистребимый шпион
+742,Tom Holland,$8;000;000 (estimated),$15;315;484,1h 33m(93 min),Худеющий
+741,Mamoru Oshii,¥330;000;000 (estimated),$1;155;520,1h 23m(83 min),Призрак в доспехах
+737,David Hogan,$9;000;000 (estimated),$3;793;614,1h 38m(98 min),Не называй меня малышкой
+736,Jan de Bont,$92;000;000 (estimated),$494;580;615,1h 53m(113 min),Смерч
+735,Michele Soavi,$4;000;000 (estimated),$253;986,1h 43m(103 min),О смерти; о любви
+733,Michael Bay,$75;000;000 (estimated),$335;062;621,2h 16m(136 min),Скала
+731,Phil Joanou,$25;000;000 (estimated),$5;009;305,2h 12m(132 min),Пленники небес
+728,John Schlesinger,None,$5;682;429,1h 45m(105 min),Неуютная ферма
+726,Bruce Beresford,None,$5;939;449,1h 43m(103 min),Последний танец
+725,Reginald Hudlin,None,$8;008;255,1h 31m(91 min),Большой белый обман
+724,Andrew Fleming,$15;000;000 (estimated),$24;825;844,1h 41m(101 min),Колдовство
+722,Brett Thompson,None,None,1h 29m(89 min),The Haunted World of Edward D. Wood Jr.
+720,None,None,None,None,None
+719,Harold Ramis,$45;000;000 (estimated),$21;075;014,1h 57m(117 min),Множество
+718,Jean-Marie Poiré,FRF 50;000;000 (estimated),$659;810,1h 47m(107 min),Пришельцы
+715,Jean-Paul Rappeneau,None,$1;320;043,2h 15m(135 min),Гусар на крыше
+714,Jim Jarmusch,$9;000;000 (estimated),$1;085;090,2h 1m(121 min),Мертвец
+711,Alan Shapiro,$25;530;000 (estimated),$20;080;020,1h 35m(95 min),Флиппер
+710,Tom DeCerchio,None,$9;255;027,1h 31m(91 min),Баскетбольная лихорадка
+709,George Scribner,$31;000;000 (estimated),$74;151;346,1h 14m(74 min),Оливер и компания
+708,Michael Lehmann,None,$34;861;807,1h 37m(97 min),Правда о кошках и собаках
+707,Lee Tamahori,$29;000;000 (estimated),$11;526;099,1h 47m(107 min),Скала Малхолланд
+706,Steve Gomer,None,$10;163;782,1h 39m(99 min),Парк Сансет
+704,Jean-Claude Van Damme,$30;000;000 (estimated),$57;400;547,1h 35m(95 min),В поисках приключений
+703,Stacy Cochran,None,$516;349,1h 26m(86 min),Парни
+700,Patrick Read Johnson,None,$4;821;759,1h 30m(90 min),Станцуем; крошка
+698,Zalman King,None,$63;174,1h 42m(102 min),Дельта Венеры
+697,Steven Baigelman,None,$3;124;440,1h 39m(99 min),Чувствуя Миннесоту
+695,Pat Verducci,None,None,1h 34m(94 min),Настоящее преступление
+694,Robert Mandel,None,$14;818;176,1h 54m(114 min),Замена
+692,Norberto Barba,$19;000;000 (estimated),$5;107;669,1h 34m(94 min),Соло
+691,Richard Benjamin,$25;000;000 (estimated),$10;082;005,1h 45m(105 min),Миссис Уинтерборн
+688,Simon Wincer,None,$24;670;346,1h 47m(107 min),Операция 'Слон'
+685,Randal Kleiser,None,$622;503,1h 50m(110 min),Это моя вечеринка
+680,Jean-Luc Godard,$220;000 (estimated),$66;651,1h 39m(99 min),Альфавилль
+679,Peter Yates,None,None,1h 49m(109 min),The Run of the Country
+678,George Hickenlooper,None,None,25m,Некоторые люди называет это отточенным лезвием
+674,Roger Vadim,$9;000;000 (estimated),$1;622,1h 38m(98 min),Barbarella
+673,Joe Pytka,$80;000;000 (estimated),$230;594;962,1h 28m(88 min),Космический джем
+671,Jim Mallon,None,$1;007;306,1h 13m(73 min),Таинственный театр 3000 года
+670,Satyajit Ray,None,$134;241,1h 45m(105 min),Apur Sansar
+668,Satyajit Ray,None,$135;342,2h 5m(125 min),Pather Panchali
+667,Alan Mehrez; Philip Tan,None,$684;351,1h 30m(90 min),Кровавый спорт 2
+665,Emir Kusturica,$14;000;000 (estimated),$182;134,2h 50m(170 min),Андеграунд
+663,Kelly Makin,None,$2;654;308,1h 29m(89 min),Таблетка радости
+662,James Foley,None,$20;831;000,1h 37m(97 min),Страх
+661,Henry Selick,$38;000;000 (estimated),$28;946;127,1h 19m(79 min),Джеймс и гигантский персик
+656,Steve Rash,$30;000;000 (estimated),$31;387;164,1h 40m(100 min),Эдди
+653,Rob Cohen,$57;000;000 (estimated),$115;267;375,1h 43m(103 min),Сердце дракона
+650,Pen Densham,None,$3;486;957,2h 3m(123 min),Молл Флэндерс
+649,Friðrik Þór Friðriksson,ISK 130;000;000 (estimated),None,1h 23m(83 min),Холодная лихорадка
+648,Brian De Palma,$80;000;000 (estimated),$457;696;391,1h 50m(110 min),Миссия невыполнима
+647,Edward Zwick,$46;000;000 (estimated),$100;860;818,1h 56m(116 min),Мужество в бою
+645,Claude Sautet,None,$955;708,1h 46m(106 min),Нелли и месье Арно
+640,Jeremiah S. Chechik,None,$17;100;266,1h 47m(107 min),Дьявольщина
+639,Spike Lee,$12;000;000 (estimated),$4;939;939,1h 48m(108 min),Девушка No6
+638,Tim Sullivan,None,$218;626,1h 50m(110 min),Джек и Сара
+637,Jonathan Lynn,$39;000;000 (estimated),$37;956;793,1h 34m(94 min),Сержант Билко
+636,Todd Verow,None,$87;433,1h 28m(88 min),Прыжок
+635,Richard Pearce,None,$10;125;417,1h 49m(109 min),Семейное дело
+634,Jonathan R. Betuel,$33;500;000 (estimated),None,1h 32m(92 min),Теодор Рекс
+633,Hal Salwen,None,$148;121,1h 20m(80 min),Звонок Денизы
+632,Ken Loach,£2;500;000 (estimated),$228;800,1h 49m(109 min),Земля и свобода
+631,Larry Leker; Paul Sabella,None,$8;620;678,1h 22m(82 min),Все псы попадают в рай 2
+628,Gregory Hoblit,$30;000;000 (estimated),$102;616;183,2h 9m(129 min),Первобытный страх
+627,Stacy Title,None,$459;749,1h 32m(92 min),Последний ужин
+626,Martin Lawrence,$8;000;000 (estimated),$35;599;803,1h 48m(108 min),Тонкая грань между любовью и ненавистью
+619,Bill Couturié,$24;000;000 (estimated),$4;422;380,1h 34m(94 min),Эд
+618,Fernando Trueba,$24;000;000 (estimated),$1;141;556,1h 58m(118 min),Двое - это слишком
+617,Pedro Almodóvar,None,$1;105;265,1h 43m(103 min),Цветок моей тайны
+616,Wolfgang Reitherman,$4;000;000 (estimated),$191;000;000,1h 18m(78 min),Коты-аристократы
+615,Franco Brusati,None,None,1h 40m(100 min),Pane e cioccolata
+613,Franco Zeffirelli,None,$5;200;601,1h 52m(112 min),Джейн Эйр
+612,Matt Reeves,$8;000;000 (estimated),$5;656;388,1h 38m(98 min),Чyжие похороны
+611,Kevin Yagher,$4;000;000 (estimated),$9;336;886,1h 25m(85 min),Восставший из ада IV: Кровное родство
+610,Gerald Potterton; John Bruno; John Halas,$9;300;000 (estimated),$547;563,1h 26m(86 min),Тяжелый метал
+609,David R. Ellis,None,$32;772;492,1h 28m(88 min),Дорога домой-II: Затерянные в Сан-Франциско
+608,Joel Coen; Ethan Coen,$7;000;000 (estimated),$60;611;975,1h 38m(98 min),Фарго
+606,Bill Condon,$6;000;000 (estimated),$13;941;216,1h 35m(95 min),Кэндимэн 2: Прощание с плотью
+605,Michael Hoffman,None,$97;529;550,1h 48m(108 min),Один прекрасный день
+602,Jean Bach,None,$527;034,1h(60 min),A Great Day in Harlem
+600,C.M. Talkington,None,$35;200,1h 41m(101 min),Любовь и 45 калибр
+599,Sam Peckinpah,$6;244;087 (estimated),$640;561,2h 25m(145 min),Дикая банда
+597,Garry Marshall,$14;000;000 (estimated),$463;406;268,1h 59m(119 min),Красотка
+596,Norman Ferguson; T. Hee; Wilfred Jackson,$2;600;000 (estimated),$121;892;045,1h 28m(88 min),Пиноккио
+595,Gary Trousdale; Kirk Wise,$25;000;000 (estimated),$451;291;298,1h 24m(84 min),Красавица и чудовище
+594,William Cottrell; David Hand; Wilfred Jackson,$1;499;000 (estimated),$185;098;309,1h 23m(83 min),Белоснежка и семь гномов
+593,Jonathan Demme,$19;000;000 (estimated),$272;742;922,1h 58m(118 min),Молчание ягнят
+592,Tim Burton,$35;000;000 (estimated),$411;569;241,2h 6m(126 min),Бэтмен
+590,Kevin Costner,$22;000;000 (estimated),$424;208;848,3h 1m(181 min),Танцующий с волками
+589,James Cameron,$102;000;000 (estimated),$517;778;573,2h 17m(137 min),Терминатор 2: Судный день
+588,Ron Clements; John Musker,$28;000;000 (estimated),$504;050;219,1h 30m(90 min),Аладдин
+587,Jerry Zucker,$22;000;000 (estimated),$505;703;557,2h 6m(126 min),Привидение
+586,Chris Columbus,$18;000;000 (estimated),$476;684;675,1h 43m(103 min),Один дома
+585,Betty Thomas,$12;000;000 (estimated),$46;576;136,1h 30m(90 min),Семейка Брэди
+583,Nanni Moretti,None,$173;696,1h 40m(100 min),Дорогой дневник
+581,Rob Epstein; Jeffrey Friedman,None,$1;400;591,1h 42m(102 min),Целлулоидный шкаф
+580,Michael Austin,None,$3;062;530,1h 37m(97 min),Принцесса Карабу
+579,Ricky Tognazzi,None,$147;107,1h 36m(96 min),Охрана
+577,George Miller,None,$16;820;893,1h 35m(95 min),Андре
+575,Penelope Spheeris,$23;000;000 (estimated),$67;308;282,1h 22m(82 min),Маленькие негодяи
+574,David O. Russell,$200;000 (estimated),$1;359;736,1h 40m(100 min),Раскрепощение
+573,Lina Wertmüller,None,$1;113;435,1h 40m(100 min),Я надеюсь; что выкарабкаюсь
+569,Andrew Scheinman,None,$12;267;790,1h 59m(119 min),Маленькая большая лига
+568,Gurinder Chadha,None,$740;827,1h 41m(101 min),Бхаджи на пляже
+567,Pedro Almodóvar,None,$2;020;357,1h 54m(114 min),Кика
+564,Dennis Hopper,None,$1;596;687,1h 42m(102 min),Конвоиры
+563,Claude Berri,FRF 164;000;000 (estimated),None,2h 40m(160 min),Жерминаль
+562,Todd Solondz,$800;000 (estimated),$4;569;882,1h 28m(88 min),Добро пожаловать в кукольный дом
+558,Pixote Hunt; Joe Johnston,$27;000;000 (estimated),$13;670;688,1h 20m(80 min),Повелитель страниц
+556,Chris Hegedus; D.A. Pennebaker,None,$901;668,1h 36m(96 min),Военная комната
+555,Tony Scott,$13;000;000 (estimated),$13;094;586,1h 59m(119 min),Настоящая любовь
+553,George P. Cosmatos,$25;000;000 (estimated),$56;506;116,2h 10m(130 min),Тумстоун: Легенда дикого запада
+552,Stephen Herek,$30;000;000 (estimated),$53;898;845,1h 45m(105 min),Три мушкетера
+551,Henry Selick,$18;000;000 (estimated),$107;800;040,1h 16m(76 min),Кошмар перед Рождеством
+550,Andrew Fleming,None,$14;815;317,1h 33m(93 min),Трое
+549,François Girard,None,$1;319;521,1h 38m(98 min),Тридцать две истории о Гленне Гульде
+548,Deran Sarafian,$50;000;000 (estimated),$16;487;349,1h 42m(102 min),Скорость падения
+547,Ernest R. Dickerson,$7;400;000 (estimated),$7;727;256,1h 36m(96 min),Игра на выживание
+546,Annabel Jankel; Rocky Morton,$48;000;000 (estimated),$20;928;292,1h 44m(104 min),Супербратья Марио
+544,Rowdy Herrington,$30;000;000 (estimated),$24;107;867,1h 42m(102 min),На расстоянии удара
+543,Thomas Schlamme,$20;000;000 (estimated),$11;585;483,1h 33m(93 min),Я женился на убийце с топором
+542,Steve Rash,$8;000;000 (estimated),$36;448;400,1h 35m(95 min),Зятёк
+541,Ridley Scott,$28;000;000 (estimated),$41;784;080,1h 57m(117 min),Бегущий по лезвию
+540,Phillip Noyce,$40;000;000 (estimated),$116;300;000,1h 47m(107 min),Щепка
+539,Nora Ephron,$21;000;000 (estimated),$227;927;165,1h 45m(105 min),Неспящие в Сиэтле
+538,Fred Schepisi,$12;000;000 (estimated),$6;405;918,1h 52m(112 min),Шесть степеней отчуждения
+537,John Duigan,None,$7;770;731,1h 38m(98 min),Сирены
+536,Gillies MacKinnon,None,$3;430;583,1h 46m(106 min),Поворот судьбы
+535,Robert Altman,$12;000;000 (estimated),$6;113;462,3h 8m(188 min),Короткий монтаж
+534,Richard Attenborough,$22;000;000 (estimated),$25;842;377,2h 11m(131 min),Страна теней
+533,Russell Mulcahy,$25;000;000 (estimated),$48;063;435,1h 48m(108 min),Тень
+532,John Waters,$13;000;000 (estimated),$7;823;437,1h 35m(95 min),Мамочка-маньячка-убийца
+531,Agnieszka Holland,$18;000;000 (estimated),$31;181;347,1h 41m(101 min),Таинственный сад
+529,Steven Zaillian,$12;000;000 (estimated),$7;266;383,1h 49m(109 min),Выбор игры
+528,Michael Ritchie,None,$2;694;234,1h 41m(101 min),Скаут
+527,Steven Spielberg,$22;000;000 (estimated),$322;161;245,3h 15m(195 min),Список Шиндлера
+526,Cyril Collard,None,$662;341,2h 6m(126 min),Дикие ночи
+524,David Anspaugh,None,$22;881;563,1h 54m(114 min),Руди
+523,Victor Nunez,$800;000 (estimated),$1;001;437,1h 54m(114 min),Руби в раю
+522,Geoffrey Wright,None,$175;732,1h 34m(94 min),Скины
+521,Peter Medak,$11;500;000 (estimated),$3;275;585,1h 50m(110 min),Ромео истекает кровью
+520,Mel Brooks,$20;000;000 (estimated),$35;739;755,1h 44m(104 min),Робин Гуд: Мужчины в трико
+519,Fred Dekker,$22;000;000 (estimated),$10;696;210,1h 44m(104 min),Робокоп 3
+518,Alan Parker,$25;000;000 (estimated),$6;562;513,1h 58m(118 min),Дорога на Вэлвилл
+517,Philip Kaufman,$35;000;000 (estimated),$107;198;790,2h 5m(125 min),Восходящее солнце
+516,Penny Marshall,$40;000;000 (estimated),$24;332;324,2h 8m(128 min),Чeловек эпохи Bозрождения
+515,James Ivory,$15;000;000 (estimated),$23;240;144,2h 14m(134 min),На исходе дня
+514,Ted Demme,$11;000;000 (estimated),$11;439;193,1h 37m(97 min),Осторожно; заложник!
+513,Mel Smith,$15;000;000 (estimated),$1;316;865,1h 48m(108 min),Убийства на радио
+512,Stuart Orme,None,$8;647;042,1h 49m(109 min),Кукловоды
+511,David S. Ward,$15;000;000 (estimated),$23;032;565,1h 52m(112 min),Программа
+510,John Singleton,$14;000;000 (estimated),$27;515;786,1h 49m(109 min),Поэтичная Джастис
+509,Jane Campion,$7;000;000 (estimated),$40;185;766,2h 1m(121 min),Пианино
+508,Jonathan Demme,$26;000;000 (estimated),$206;678;440,2h 5m(125 min),Филадельфия
+507,Clint Eastwood,$30;000;000 (estimated),$135;130;999,2h 18m(138 min),Совершенный мир
+506,Sally Potter,$4;000;000 (estimated),$5;421;428,1h 34m(94 min),Орландо
+505,Rob Reiner,$40;000;000 (estimated),$7;182;747,1h 27m(87 min),Норт
+504,Martin Campbell,$20;000;000 (estimated),$15;339;030,1h 58m(118 min),Побег невозможен
+502,Christopher Cain,$12;000;000 (estimated),$15;876;353,1h 47m(107 min),Парень-каратист 4
+501,Mike Leigh,None,$1;797;195,2h 11m(131 min),Обнаженная
+500,Chris Columbus,$25;000;000 (estimated),$441;286;195,2h 5m(125 min),Миссис Даутфайр
+499,Anthony Minghella,$13;000;000 (estimated),$3;125;424,1h 38m(98 min),Мистер Прекрасный
+497,Kenneth Branagh,$11;000;000 (estimated),$22;549;338,1h 51m(111 min),Много шума из ничего
+496,Tom Noonan,$120;000 (estimated),$141,1h 31m(91 min),Что случилось тогда...
+495,Nagisa Ôshima,None,$569,1h 49m(109 min),Ai no korîda
+494,Stuart Baird,$55;000;000 (estimated),$121;969;216,2h 13m(133 min),Приказано уничтожить
+493,Albert Hughes; Allen Hughes,$3;500;000 (estimated),$27;912;072,1h 37m(97 min),Угроза для общества
+492,Woody Allen,$13;500;000 (estimated),$11;330;911,1h 44m(104 min),Загадочное убийство в Манхэттэне
+491,Mel Gibson,$20;000;000 (estimated),$24;760;338,1h 55m(115 min),Человек без лица
+490,Harold Becker,$20;000;000 (estimated),$46;405;336,1h 47m(107 min),Готова на всё
+489,Richard Benjamin,$22;000;000 (estimated),$104;942;695,1h 51m(111 min),Сделано в Америке
+488,David Cronenberg,$17;000;000 (estimated),$1;498;795,1h 41m(101 min),М. Баттерфляй
+487,Simon Wincer,A$36;000;000 (estimated),$16;821;273,1h 38m(98 min),Джек - молния
+486,James Lapine,None,$12;440;858,1h 31m(91 min),Жизнь с Майки
+485,John McTiernan,$85;000;000 (estimated),$137;298;489,2h 10m(130 min),Последний киногерой
+484,Daniel Petrie,None,$9;994;609,1h 34m(94 min),Лесси
+482,Roger Avary,$1;500;000 (estimated),$418;961,1h 36m(96 min),Убить Зои
+481,Dominic Sena,$9;000;000 (estimated),$2;395;231,1h 57m(117 min),Калифорния
+480,Steven Spielberg,$63;000;000 (estimated),$1;104;379;926,2h 7m(127 min),Парк юрского периода
+479,Stephen Hopkins,$21;000;000 (estimated),$12;526;677,1h 50m(110 min),Ночь страшного суда
+478,Barry Levinson,$30;000;000 (estimated),$3;783;003,1h 52m(112 min),Джимми-Голливуд
+477,Brian Gibson,$15;000;000 (estimated),$39;100;956,1h 58m(118 min),На что способна любовь
+476,Matty Rich,$8;000;000 (estimated),$8;880;705,1h 50m(110 min),Чернильница
+475,Jim Sheridan,$13;000;000 (estimated),$65;796;862,2h 13m(133 min),Во имя отца
+474,Wolfgang Petersen,$40;000;000 (estimated),$176;997;168,2h 8m(128 min),На линии огня
+473,Daniel Petrie Jr.,None,$28;881;266,1h 31m(91 min),Армейские приключения
+472,James L. Brooks,$40;000;000 (estimated),$10;424;645,1h 55m(115 min),Я сделаю все
+471,Joel Coen; Ethan Coen,$40;000;000 (estimated),$2;816;518,1h 51m(111 min),Подручный Хадсакера
+470,Eric Meza,None,$19;281;235,1h 40m(100 min),Домашняя вечеринка 3
+469,Bille August,$40;000;000 (estimated),$6;265;311,2h 25m(145 min),Дом духов
+468,Christopher Monger,$40;997;769 (estimated),$10;904;930,1h 39m(99 min),Англичанин; который поднялся на холм; но спустился с горы
+467,Julianna Lavin,None,$23;808,1h 35m(95 min),Мальчишник наоборот
+466,Jim Abrahams,$25;000;000 (estimated),$133;752;825,1h 26m(86 min),Горячие головы 2
+464,John Woo,$18;000;000 (estimated),$74;189;677,1h 37m(97 min),Трудная мишень
+461,Rose Troche,$15;000 (estimated),$2;405;285,1h 23m(83 min),Ловись; рыбка
+460,Howard Deutch,$30;000;000 (estimated),$18;869;594,1h 49m(109 min),Как справиться с отцом
+459,Roger Donaldson,None,$30;057;974,1h 55m(115 min),Побег
+458,Walter Hill,$35;000;000 (estimated),$18;635;620,1h 55m(115 min),Джеронимо: Американская легенда
+457,Andrew Davis,$44;000;000 (estimated),$368;875;760,2h 10m(130 min),Беглец
+456,Boaz Yakin,$3;500;000 (estimated),$8;094;616,1h 54m(114 min),Дерзкий
+455,Simon Wincer,$20;000;000 (estimated),$153;709;806,1h 52m(112 min),Освободите Вилли
+454,Sydney Pollack,$42;000;000 (estimated),$270;248;367,2h 34m(154 min),Фирма
+453,Barry Sonnenfeld,$30;000;000 (estimated),$11;146;270,1h 36m(96 min),Консьерж
+452,John Irvin,None,$6;243;722,1h 41m(101 min),Вдовья гора
+451,Steve Kloves,None,$9;709;451,2h 6m(126 min),Плоть от плоти
+450,Alek Keshishian,None,$20;016;254,1h 41m(101 min),С почестями
+449,Rusty Cundieff,$999;999 (estimated),$233;824,1h 28m(88 min),Страх перед черной шляпой
+448,Peter Weir,None,$6;995;302,2h 2m(122 min),Бесстрашный
+446,Kaige Chen,$4;000;000 (estimated),$8;442;285,2h 51m(171 min),Прощай; моя наложница
+445,Carl Reiner,None,$7;839;327,1h 31m(91 min),Фатальный инстинкт
+444,Gus Van Sant,$8;000;000 (estimated),$1;708;873,1h 46m(106 min),Даже девушки-ковбои иногда грустят
+442,Marco Brambilla,$57;000;000 (estimated),$58;056;466,1h 55m(115 min),Разрушитель
+441,Richard Linklater,$6;900;000 (estimated),$8;260;382,1h 43m(103 min),Под кайфом и в смятении
+440,Ivan Reitman,$28;000;000 (estimated),$63;270;710,1h 50m(110 min),Дейв
+438,Gregg Champion,$35;000;000 (estimated),$20;280;016,1h 42m(102 min),У ковбоев так принято
+437,Michael Ritchie,None,$11;391;093,1h 33m(93 min),Отвали!
+436,Richard Rush,$40;000;000 (estimated),$19;726;050,2h 1m(121 min),Цвет ночи
+435,Steve Barron,$30;000;000 (estimated),$21;274;717,1h 28m(88 min),Яйцеголовые
+434,Renny Harlin,$70;000;000 (estimated),$255;000;211,1h 53m(113 min),Скалолаз
+433,Mick Jackson,$18;000;000 (estimated),$7;355;425,1h 47m(107 min),Стерлось из памяти
+432,Paul Weiland,$40;000;000 (estimated),$43;622;150,1h 56m(116 min),Городские пижоны 2: Легенда о золоте Кёрли
+431,Brian De Palma,$30;000;000 (estimated),$63;848;322,2h 24m(144 min),Путь Карлито
+430,John Whitesell,$13;000;000 (estimated),$2;570;550,1h 30m(90 min),Девушка из календаря
+429,Adam Resnick,$9;000;000 (estimated),$3;662;459,1h 20m(80 min),Юнга
+428,Robert De Niro,$22;000;000 (estimated),$17;287;898,2h 1m(121 min),Бронкская история
+427,Jennifer Lynch,None,$1;796;389,1h 47m(107 min),Елена в ящике
+426,Abel Ferrara,$13;000;000 (estimated),$428;868,1h 27m(87 min),Похитители тел
+425,Tony Richardson,$16;000;000 (estimated),$3;359;465,1h 41m(101 min),Голубое небо
+424,William Friedkin,None,$23;070;663,1h 48m(108 min),Азартная игра
+423,Stephen Hopkins,$28;000;000 (estimated),$30;156;002,2h 1m(121 min),Взорванная жизнь
+422,Michael Apted,$11;000;000 (estimated),$16;696;219,1h 46m(106 min),Мгновение ока
+421,Caroline Thompson,None,$4;630;377,1h 28m(88 min),Чeрный красавец
+420,John Landis,$50;000;000 (estimated),$119;208;989,1h 44m(104 min),Полицейский из Беверли-Хиллз 3
+419,Penelope Spheeris,$25;000;000 (estimated),$57;405;220,1h 32m(92 min),Деревенщина из Беверли-Хиллз
+418,Bill Forsyth,$40;000;000 (estimated),$1;519;366,2h 2m(122 min),Быть человеком
+417,Whit Stillman,$3;200;000 (estimated),$7;266;973,1h 41m(101 min),Барселона
+416,Jonathan Kaplan,$25;000;000 (estimated),$15;240;435,1h 39m(99 min),Плохие девчонки
+415,John Badham,None,$20;208;496,1h 48m(108 min),Слежка 2: Снова в засаде
+414,Paul Michael Glaser,$17;080;000 (estimated),$21;011;318,1h 47m(107 min),Непобедимый дикарь
+413,Michael Lehmann,None,$5;751;882,1h 32m(92 min),Пустоголовые
+412,Martin Scorsese,$34;000;000 (estimated),$32;255;953,2h 19m(139 min),Эпоха невинности
+410,Barry Sonnenfeld,$47;000;000 (estimated),$48;919;043,1h 34m(94 min),Ценности семейки Аддамс
+409,Jeff Pollack,$3;500;000 (estimated),$16;192;320,1h 36m(96 min),Над кольцом
+408,John G. Avildsen,$7;000;000 (estimated),$19;623;396,1h 45m(105 min),8 секунд
+407,John Carpenter,$8;000;000 (estimated),$8;927;035,1h 35m(95 min),В пасти безумия
+406,Michael Corrente,$80;000 (estimated),$514;775,1h 37m(97 min),Федерал Хилл
+405,Andrew Morahan,$26;000;000 (estimated),$12;303;080,1h 39m(99 min),Горец 3: Последнее измерение
+393,Steven E. de Souza,$35;000;000 (estimated),$99;433;436,1h 42m(102 min),Уличный боец
+391,Doug McHenry,$7;000;000 (estimated),$20;851;521,1h 59m(119 min),Узы братства
+390,Russ Meyer,$45;000 (estimated),None,1h 23m(83 min),Faster; Pussycat! Kill! Kill!
+389,Yves Angelo,None,$464;284,1h 50m(110 min),Полковник Шабер
+388,Robert Lee King; Raoul O'Connell; Brian Sloan,None,None,1h 31m(91 min),Boys Life: Three Stories of Love; Lust; and Liberation
+387,Keenen Ivory Wayans,$10;000;000 (estimated),$29;392;418,1h 40m(100 min),Пропавшие миллионы
+386,Jefery Levy,None,$63;513,1h 36m(96 min),Японский городовой
+385,Suri Krishnamma,None,$920;916,1h 39m(99 min),Любовь без имени
+384,Damian Harris,$15;000;000 (estimated),$3;674;841,1h 48m(108 min),Плохая компания
+383,Lawrence Kasdan,$63;000;000 (estimated),$25;052;000,3h 11m(191 min),Уайатт Эрп
+382,Mike Nichols,$70;000;000 (estimated),$131;002;597,2h 5m(125 min),Волк
+381,Luis Mandoki,None,$50;021;959,2h 6m(126 min),Когда мужчина любит женщину
+380,James Cameron,$115;000;000 (estimated),$378;882;411,2h 21m(141 min),Правдивая ложь
+379,Peter Hyams,$27;000;000 (estimated),$101;646;581,1h 39m(99 min),Патруль времени
+378,Ron Underwood,$38;000;000 (estimated),$20;667;959,1h 39m(99 min),Без слов
+377,Jan de Bont,$30;000;000 (estimated),$350;448;145,1h 56m(116 min),Скорость
+376,Curtis Hanson,$45;000;000 (estimated),$94;216;343,1h 51m(111 min),Дикая река
+374,Donald Petrie,$40;000;000 (estimated),$38;087;756,1h 35m(95 min),Богатенький Ричи
+373,John Dahl,$8;000;000 (estimated),$2;502;551,1h 38m(98 min),Придорожное заведение
+372,Ben Stiller,$11;500;000 (estimated),$33;351;557,1h 39m(99 min),Реальность кусается
+371,Ron Howard,$6;000;000 (estimated),$48;424;341,1h 52m(112 min),Газета
+370,Peter Segal,$30;000;000 (estimated),$51;132;598,1h 23m(83 min),Голый пистолет 33 1/3: Последний выпад
+369,Alan Rudolph,$7;000;000 (estimated),$2;144;667,2h 5m(125 min),Миссис Паркер и порочный круг
+368,Richard Donner,$75;000;000 (estimated),$183;031;272,2h 7m(127 min),Мэверик
+367,Chuck Russell,$23;000;000 (estimated),$351;583;407,1h 41m(101 min),Маска
+366,Wes Craven,$8;000;000 (estimated),$19;721;741,1h 52m(112 min),Кошмар на улице Вязов 7: Новый кошмар
+365,Bernardo Bertolucci,$35;000;000 (estimated),$4;885;392,2h 3m(123 min),Маленький Будда
+364,Roger Allers; Rob Minkoff,$45;000;000 (estimated),$979;161;373,1h 28m(88 min),Король лев
+363,Ray Müller,None,$449;707,3h 3m(183 min),Прекрасная и ужасная жизнь Лени Рифеншталь
+362,Stephen Sommers,$27;000;000 (estimated),$52;389;402,1h 51m(111 min),Книга джунглей
+361,Andrew Bergman,$20;000;000 (estimated),$37;939;757,1h 41m(101 min),Счастливый случай
+360,Charles Shyer,$45;000;000 (estimated),$30;806;194,2h 3m(123 min),Я люблю неприятности
+359,Darnell Martin,None,$1;760;527,1h 44m(104 min),А мне так нравится
+358,John Singleton,None,$38;290;723,2h 8m(128 min),Bыcшее образование
+357,Mike Newell,$4;400;000 (estimated),$245;700;832,1h 57m(117 min),Четыре свадьбы и одни похороны
+356,Robert Zemeckis,$55;000;000 (estimated),$678;226;465,2h 22m(142 min),Форрест Гамп
+355,Brian Levant,$46;000;000 (estimated),$341;631;208,1h 31m(91 min),Флинтстоуны
+354,Ron Shelton,$25;500;000 (estimated),$1;007;583,2h 8m(128 min),Кобб
+353,Alex Proyas,$23;000;000 (estimated),$50;844;565,1h 42m(102 min),Ворон
+352,Spike Lee,$14;000;000 (estimated),$13;642;925,1h 55m(115 min),Круклин
+351,Jessie Nelson,$15;000;000 (estimated),$20;164;171,1h 55m(115 min),Коррина; Коррина
+350,Joel Schumacher,$45;000;000 (estimated),$117;615;211,1h 59m(119 min),Клиент
+349,Phillip Noyce,$62;000;000 (estimated),$215;887;717,2h 21m(141 min),Прямая и явная угроза
+348,Woody Allen,$20;000;000 (estimated),$13;383;747,1h 38m(98 min),Пули над Бродвеем
+347,Roman Polanski,$5;000;000 (estimated),$1;862;805,2h 19m(139 min),Горькая луна
+346,Iain Softley,None,$4;708;451,1h 40m(100 min),Битлз: Четыре плюс один (Пятый в квартете)
+345,Stephan Elliott,None,$11;302;351,1h 44m(104 min),Приключения Присциллы; королевы пустыни
+344,Tom Shadyac,$15;000;000 (estimated),$107;217;396,1h 26m(86 min),Эйс Вентура: Розыск домашних животных
+343,Melanie Mayron,$6;500;000 (estimated),$9;685;976,1h 34m(94 min),Веселые няньки
+342,P.J. Hogan,$9;000;000 (estimated),$15;510;889,1h 46m(106 min),Свадьба Мюриэл
+341,Mina Shum,None,$759;393,1h 27m(87 min),Двойная радость
+340,Jon Avnet,None,$16;928;556,2h 6m(126 min),Война
+339,Jon Turteltaub,$17;000;000 (estimated),$182;057;016,1h 43m(103 min),Пока ты спал
+338,Brett Leonard,$30;000;000 (estimated),$24;047;675,1h 46m(106 min),Виpтуозность
+337,Lasse Hallström,$11;000;000 (estimated),$10;032;765,1h 58m(118 min),Что гложет Гилберта Грейпа
+336,Preston A. Whitmore II,$15;000;000 (estimated),$6;014;341,1h 28m(88 min),Ходячие мертвецы
+335,Steven Soderbergh,$6;500;000 (estimated),$536;023,1h 39m(99 min),Там внутри
+334,Louis Malle,None,$1;746;050,1h 59m(119 min),Ваня с 42-й улицы
+333,Peter Segal,$20;000;000 (estimated),$32;679;899,1h 37m(97 min),Увалень Томми
+332,John Carpenter,$22;000;000 (estimated),$9;418;365,1h 38m(98 min),Деревня проклятых
+331,Brian Gilbert,None,$538;534,2h 5m(125 min),Том и Вив
+330,Rusty Cundieff,$6;000;000 (estimated),$11;837;928,1h 38m(98 min),Истории из морга
+329,David Carson,$35;000;000 (estimated),$118;071;125,1h 58m(118 min),Звёздный путь: Поколения
+328,Ernest R. Dickerson,$13;000;000 (estimated),$21;089;146,1h 32m(92 min),Байки из склепа: Демон ночи
+327,Rachel Talalay,$25;000;000 (estimated),$4;064;495,1h 44m(104 min),Танкистка
+326,Yimou Zhang,None,$2;332;728,2h 13m(133 min),Жить
+325,Kelly Makin,None,$4;686;937,1h 31m(91 min),Большое путешествие
+324,Geoff Burton; Kevin Dowling,A$3;465;000 (estimated),$766;464,1h 40m(100 min),Чего мы стоим в жизни
+322,George Huang,$700;000 (estimated),$382;928,1h 33m(93 min),Среди акул
+321,Tomás Gutiérrez Alea; Juan Carlos Tabío,None,$2;087;569,1h 48m(108 min),Клубника и шоколад
+320,Scott McGehee; David Siegel,None,$102;780,1h 36m(96 min),Швы
+319,Danny Boyle,$2;500;000 (estimated),$8;418;797,1h 29m(89 min),Неглубокая могила
+318,Frank Darabont,$25;000;000 (estimated),$29;334;033,2h 22m(142 min),Побег из Шоушенка
+317,John Pasquin,$22;000;000 (estimated),$190;539;357,1h 37m(97 min),Санта Клаус
+316,Roland Emmerich,$55;000;000 (estimated),$196;567;262,2h 1m(121 min),Звёздные врата
+315,Luis Llosa,$45;000;000 (estimated),$170;362;582,1h 50m(110 min),Специалист
+314,John Sayles,$3;000;000 (estimated),$6;159;269,1h 43m(103 min),Тайна острова Роан-Иниш
+313,Richard Rich,$45;000;000 (estimated),$9;771;658,1h 33m(93 min),Принцесса Лебедь
+312,Harold Ramis,None,$912;082,1h 35m(95 min),Стюарт спасает свою семью
+311,George Mihalka,CA$2;500;000 (estimated),None,1h 34m(94 min),Родственный страх
+310,Fred Gerber,None,None,1h 25m(85 min),Ребёнок напрокат
+308,Krzysztof Kieslowski,None,$1;290;034,1h 32m(92 min),Три цвета: Белый
+307,Krzysztof Kieslowski,None,$1;554;108,1h 38m(98 min),Три цвета: Синий
+306,Krzysztof Kieslowski,None,$3;642;756,1h 39m(99 min),Три цвета: Красный
+305,Robert Altman,$18;000;000 (estimated),$11;300;653,2h 13m(133 min),Высокая мода
+304,Peter Yates,$22;000;000 (estimated),$12;096;881,1h 48m(108 min),Соседи по комнате
+303,Sam Raimi,$32;000;000 (estimated),$18;636;537,1h 48m(108 min),Быстрый и мёртвый
+302,Patrice Chéreau,DEM 42;000;000 (estimated),$1;318;578,2h 41m(161 min),Королева Марго
+301,Kayo Hatta,None,$1;238;905,1h 34m(94 min),Невеста по фотографии
+300,Robert Redford,$31;000;000 (estimated),$24;822;619,2h 13m(133 min),Телевикторина
+299,Antonia Bird,None,$4;165;845,1h 45m(105 min),Священник
+298,Ang Lee,$400;000 (estimated),$152;322,1h 45m(105 min),Толкающие руки
+296,Quentin Tarantino,$8;000;000 (estimated),$213;928;762,2h 34m(154 min),Криминальное чтиво
+295,Joshua Brand,None,$345;972,1h 34m(94 min),Пироманьяк: История любви
+294,Mira Nair,$11;000;000 (estimated),$2;832;826,1h 53m(113 min),Семья Перес
+293,Luc Besson,$16;000;000 (estimated),$20;330;788,1h 50m(110 min),Леон
+292,Wolfgang Petersen,$50;000;000 (estimated),$189;859;560,2h 7m(127 min),Эпидемия
+291,Anne Goursaud,None,None,1h 46m(106 min),Ядовитый плющ 2: Лили
+290,Lee Tamahori,None,$1;608;610,1h 42m(102 min),Когда-то были воинами
+289,Norman Jewison,None,$20;059;210,1h 49m(109 min),Только ты
+288,Oliver Stone,$34;000;000 (estimated),$50;287;182,1h 59m(119 min),Прирожденные убийцы
+287,Alan Jacobs,None,None,1h 38m(98 min),Нина берёт любовника
+285,Vadim Jean,£3;000;000 (estimated),None,1h 29m(89 min),Большой бедлам
+284,Tôru Murakawa,None,None,1h 33m(93 min),Нью-йоркский полицейский
+283,Nick Gomez,$5;000;000 (estimated),$3;565;508,1h 38m(98 min),Дела в Нью-Джерси
+282,Michael Apted,$24;500;000 (estimated),$106;683;817,1h 52m(112 min),Нелл
+281,Robert Benton,$20;000;000 (estimated),$39;491;975,1h 50m(110 min),Дураков нет
+280,Marc Rocco,None,$17;381;942,2h 2m(122 min),Убийство первой степени
+279,Gregory Nava,$5;500;000 (estimated),$11;079;373,2h 8m(128 min),Моя семья
+278,David Frankel,None,$5;221;281,1h 35m(95 min),Рапсодия Майами
+277,Les Mayfield,None,$46;264;384,1h 54m(114 min),Чудo на 34-й улице
+276,Richard Benjamin,None,$18;137;661,1h 50m(110 min),Карманные деньги
+275,Nora Ephron,$15;000;000 (estimated),$6;821;850,1h 37m(97 min),Совершенно чокнутый
+274,James Orr,None,$40;070;995,1h 36m(96 min),Кто в доме хозяин
+273,Kenneth Branagh,$45;000;000 (estimated),$112;006;296,2h 3m(123 min),Франкенштейн
+272,Nicholas Hytner,$65;897;768 (estimated),$15;238;689,1h 50m(110 min),Безумие короля Георга
+271,Stephen Gyllenhaal,$17;000;000 (estimated),$7;603;766,1h 51m(111 min),Дело Исайи
+270,Glenn Gordon Caron,$60;000;000 (estimated),$18;272;894,1h 48m(108 min),Любовный роман
+269,Allison Anders,None,$3;267;313,1h 32m(92 min),Моя безумная жизнь
+267,Nick Castle,None,$30;112;050,1h 35m(95 min),Майор Пэйн
+266,Edward Zwick,$30;000;000 (estimated),$160;638;883,2h 13m(133 min),Легенды осени
+265,Alfonso Arau,$2;000;000 (estimated),$21;744;201,1h 45m(105 min),Как вода для шоколада
+263,Ken Loach,$38;976;598 (estimated),$152;457,1h 41m(101 min),Божья коровка; улети на небо
+262,Alfonso Cuarón,$17;000;000 (estimated),$10;015;449,1h 37m(97 min),Маленькая принцесса
+261,Gillian Armstrong,$18;000;000 (estimated),$50;085;123,1h 55m(115 min),Маленькие женщины
+260,George Lucas,$11;000;000 (estimated),$775;398;507,2h 1m(121 min),Звёздные войны: Эпизод 4 - Новая надежда
+259,Barbet Schroeder,$40;000;000 (estimated),$14;942;422,1h 41m(101 min),Поцелуй смерти
+258,Michael Gottlieb,$15;000;000 (estimated),$13;406;717,1h 29m(89 min),Первый рыцарь при дворце короля Артура
+257,Arne Glimcher,None,$36;853;222,1h 42m(102 min),Правое дело
+256,Ivan Reitman,$60;000;000 (estimated),$108;431;355,1h 49m(109 min),Джуниор
+255,James Melkonian,$7;000;000 (estimated),$7;557;877,1h 22m(82 min),Шутники
+254,James Ivory,$14;000;000 (estimated),$2;473;668,2h 19m(139 min),Джефферсон в Париже
+253,Neil Jordan,$60;000;000 (estimated),$223;664;608,2h 3m(123 min),Интервью с вампиром
+252,Fred Schepisi,$25;000;000 (estimated),$26;381;221,1h 40m(100 min),Коэффициент интеллекта
+251,J.F. Lawton,$20;000;000 (estimated),$6;609;661,1h 51m(111 min),Преследуемый
+250,Steven Brill,None,$17;689;177,1h 37m(97 min),Толстопузы
+249,Bernard Rose,None,$9;914;409,2h 1m(121 min),Бессмертная возлюбленная
+248,Randall Miller,$10;500;000 (estimated),$26;325;256,1h 53m(113 min),Гость
+247,Peter Jackson,$5;000;000 (estimated),$3;049;950,1h 39m(99 min),Небесные создания
+246,Steve James,$700;000 (estimated),$11;830;611,2h 50m(170 min),Баскетбольные мечты
+243,Mark Lewis,None,$3;941;146,1h 30m(90 min),Горди
+242,Gérard Corbiau,None,$1;600;226,1h 51m(111 min),Фаринелли-кастрат
+241,Carlo Carlei,$15;000;000 (estimated),$3;987;768,1h 36m(96 min),Флюк
+240,Brett Leonard,$15;000;000 (estimated),$12;201;255,1h 46m(106 min),Убежище
+239,Kevin Lima,$18;000;000 (estimated),$35;353;863,1h 18m(78 min),Каникулы Гуфи
+238,Phillip Borsos,None,$11;642;946,1h 21m(81 min),Далеко от дома: Приключения желтого пса
+237,Billy Crystal,None,$33;177;694,1h 41m(101 min),Забыть Париж
+236,Lawrence Kasdan,$40;000;000 (estimated),$101;982;854,1h 51m(111 min),Французский поцелуй
+235,Tim Burton,$18;000;000 (estimated),$5;888;242,2h 7m(127 min),Эд Вуд
+234,Garry Marshall,$25;000;000 (estimated),$6;841;570,1h 53m(113 min),Выход к Раю
+233,Atom Egoyan,CA$2;000;000 (estimated),$4;221;036,1h 43m(103 min),Экзотика
+232,Ang Lee,None,$7;294;403,2h 4m(124 min),Ешь; пей; мужчина; женщина
+231,Peter Farrelly; Bobby Farrelly,$17;000;000 (estimated),$247;290;327,1h 47m(107 min),Тупой и еще тупее
+230,Taylor Hackford,None,$24;361;867,2h 12m(132 min),Долорес Клэйборн
+229,Roman Polanski,$12;000;000 (estimated),$3;103;716,1h 43m(103 min),Смерть и девушка
+228,Jack Baran,None,$1;176;982,1h 42m(102 min),Дестини включает радио
+227,John Badham,$45;000;000 (estimated),$28;735;315,1h 41m(101 min),Зона высадки
+225,Barry Levinson,$55;000;000 (estimated),$214;015;089,2h 8m(128 min),Разоблачение
+224,Jeremy Leven,$25;000;000 (estimated),$68;792;531,1h 37m(97 min),Дон Жуан де Марко
+223,Kevin Smith,$27;000 (estimated),$3;154;971,1h 32m(92 min),Клерки
+222,Pat O'Connor,None,$23;389;975,1h 43m(103 min),Круг друзей
+220,Stuart Gordon,None,None,1h 30m(90 min),Урод в замке
+219,Peter Horton,None,$2;568;425,1h 37m(97 min),Лекарство
+218,Herbert Ross,$21;000;000 (estimated),$23;440;188,1h 55m(115 min),Парни побоку
+217,Guy Ferland,$2;000;000 (estimated),None,1h 30m(90 min),Приходящая няня
+216,Tamra Davis,$10;000;000 (estimated),$26;488;734,1h 29m(89 min),Билли Мэдисон
+215,Richard Linklater,$2;500;000 (estimated),$6;574;201,1h 41m(101 min),Перед рассветом
+214,Milcho Manchevski,$1;900;000 (estimated),$763;847,1h 53m(113 min),Перед дождем
+213,Nikita Mikhalkov,$2;800;000 (estimated),$2;313;461,2h 15m(135 min),Утомлённые солнцем
+212,Greg Beeman,None,$7;919;823,1h 30m(90 min),Измученные походом
+211,Mike Figgis,None,$487;391,1h 37m(97 min),Версия Браунинга
+210,Walter Hill,$30;000;000 (estimated),$2;193;982,1h 37m(97 min),Дикий Билл
+209,Desmond Nakano,$7;000;000 (estimated),$3;734;870,1h 29m(89 min),Участь белого человека
+208,Kevin Reynolds,$175;000;000 (estimated),$264;218;220,2h 15m(135 min),Водный мир
+207,Alfonso Arau,$20;000;000 (estimated),$50;008;143,1h 42m(102 min),Прогулка в облаках
+206,Douglas Keeve,None,$2;875;086,1h 13m(73 min),Нараспашку
+205,Diane Keaton,None,$7;929;434,1h 33m(93 min),Сумасшедшие герои
+204,Geoff Murphy,$60;000;000 (estimated),$104;324;083,1h 40m(100 min),В осаде 2: Тёмная территория
+203,Beeban Kidron,$30;000;000 (estimated),$47;774;193,1h 49m(109 min),Вонгу Фу; с благодарностью за всё! Джули Ньюмар
+202,Agnieszka Holland,$8;000;000 (estimated),$340;139,1h 51m(111 min),Полное затмение
+201,Martha Coolidge,$10;000;000 (estimated),$7;027;517,1h 55m(115 min),Три желания
+199,Jacques Demy,None,$206;931,1h 31m(91 min),Шербургские зонтики
+198,Kathryn Bigelow,$42;000;000 (estimated),$7;961;763,2h 25m(145 min),Странные дни
+196,Roger Donaldson,$35;000;000 (estimated),$113;374;103,1h 48m(108 min),Особь
+195,Lasse Hallström,None,$50;865;589,1h 46m(106 min),Тема для разговора
+194,Wayne Wang,$7;000;000 (estimated),$8;367;636,1h 52m(112 min),Дым
+193,Paul Verhoeven,$45;000;000 (estimated),$20;371;509,2h 11m(131 min),Шоугёлз
+191,Roland Joffé,$46;000;000 (estimated),$10;382;407,2h 15m(135 min),Алая буква
+190,Todd Haynes,$1;000;000 (estimated),$512;558,1h 59m(119 min),Спасение
+189,Norman René,None,None,1h 31m(91 min),Безрассудные
+188,Gregory Widen,$8;000;000 (estimated),$16;115;878,1h 38m(98 min),Пророчество
+187,Daisy von Scherler Mayer,$150;000 (estimated),$473;980,1h 34m(94 min),Тусовщица
+186,Chris Columbus,None,$138;510;230,1h 43m(103 min),Девять месяцев
+185,Irwin Winkler,$22;000;000 (estimated),$110;627;965,1h 54m(114 min),Сеть
+184,Michael Almereyda,$1;000;000 (estimated),$443;169,1h 33m(93 min),Надя
+183,Anthony Waller,$2;000;000 (estimated),$1;125;910,1h 35m(95 min),Немой свидетель
+181,Bryan Spicer,$20;000;000 (estimated),$66;433;194,1h 35m(95 min),Могучие Морфы Рейнджеры Силы
+180,Kevin Smith,$8;000;000 (estimated),$2;122;561,1h 34m(94 min),Тусовщики из супермаркета
+179,Antonia Bird,None,$15;453;274,1h 33m(93 min),Дикая любовь
+178,Denys Arcand,None,$542;985,1h 40m(100 min),Любовь и бренные останки
+177,Clive Barker,$12;000;000 (estimated),$13;294;422,1h 49m(109 min),Повелитель иллюзий
+176,Tom DiCillo,$500;000 (estimated),$1;111;790,1h 30m(90 min),Жизнь в забвении
+175,Larry Clark,$1;500;000 (estimated),$7;412;216,1h 31m(91 min),Детки
+174,John Fortenberry,None,$17;014;653,1h 28m(88 min),Долг присяжного
+173,Danny Cannon,$90;000;000 (estimated),$113;493;481,1h 36m(96 min),Судья Дредд
+172,Robert Longo,$26;000;000 (estimated),$19;077;036,1h 43m(103 min),Джонни Мнемоник
+171,Christopher Ashley,None,$3;487;767,1h 32m(92 min),Джеффри
+170,Iain Softley,$20;000;000 (estimated),$7;566;199,1h 45m(105 min),Хакеры
+169,Dwight H. Little,None,$30;077;111,1h 35m(95 min),Освободите Вилли 2: Новое приключение
+168,Jerry Zucker,$55;000;000 (estimated),$127;600;435,2h 14m(134 min),Первый рыцарь
+166,Gregg Araki,None,$287;811,1h 23m(83 min),Поколение игры 'Doom'
+165,John McTiernan,$90;000;000 (estimated),$366;101;666,2h 8m(128 min),Крепкий орешек 3
+164,Carl Franklin,$27;000;000 (estimated),$16;141;551,1h 42m(102 min),Дьявол в голубом платье
+163,Robert Rodriguez,$7;000;000 (estimated),$25;406;131,1h 44m(104 min),Отчаянный
+162,Terry Zwigoff,None,$3;041;083,1h 59m(119 min),Крамб
+161,Tony Scott,$53;000;000 (estimated),$157;387;195,1h 56m(116 min),Багровый прилив
+160,Frank Marshall,$50;000;000 (estimated),$152;022;101,1h 49m(109 min),Конго
+159,Spike Lee,$25;000;000 (estimated),$13;071;518,2h 8m(128 min),Толкачи
+158,Brad Silberling,$55;000;000 (estimated),$288;144;179,1h 40m(100 min),Каспер
+157,Michael Moore,$11;000;000 (estimated),$163;971,1h 31m(91 min),Канадский бекон
+156,Paul Auster; Wayne Wang; Harvey Wang,$2;000;000 (estimated),$1;268;636,1h 23m(83 min),С унынием в лице
+155,John Boorman,$23;000;000 (estimated),$5;750;110,1h 40m(100 min),За пределами Рангуна
+154,Luis Buñuel,None,$4;162;697,1h 40m(100 min),Belle de jour
+153,Joel Schumacher,$100;000;000 (estimated),$336;567;158,2h 1m(121 min),Бэтмен навсегда
+152,Abel Ferrara,None,$307;308,1h 22m(82 min),Зависимость
+151,Michael Caton-Jones,$28;000;000 (estimated),$31;596;911,2h 19m(139 min),Роб Рой
+150,Ron Howard,$52;000;000 (estimated),$355;237;933,2h 20m(140 min),Аполлон 13
+149,Hal Hartley,$2;300;000 (estimated),$757;088,1h 45m(105 min),Дилетанты
+148,Mike Newell,$4;000;000 (estimated),$259;724,1h 52m(112 min),Ужасно большое приключение
+147,Scott Kalvert,$2;000;000 (estimated),$2;402;438,1h 42m(102 min),Дневник баскетболиста
+146,Christopher Cain,None,$7;506;759,1h 24m(84 min),Удивительное приключение панды
+145,Michael Bay,$19;000;000 (estimated),$141;407;024,1h 59m(119 min),Плохие парни
+144,Edward Burns,$238;000 (estimated),$10;426;506,1h 38m(98 min),Братья МакМаллен
+141,Mike Nichols,$31;000;000 (estimated),$185;260;553,1h 57m(117 min),Клетка для пташек
+140,Jon Avnet,$60;000;000 (estimated),$100;688;705,2h 4m(124 min),Близко к сердцу
+137,Dirk Shafer,None,$209;935,1h 26m(86 min),Man of the Year
+135,David S. Ward,$31;000;000 (estimated),$37;553;752,1h 32m(92 min),Убрать перископ
+132,William Friedkin,$50;000;000 (estimated),$9;851;610,1h 35m(95 min),Шлюха
+129,Bryan Gordon,None,None,1h 35m(95 min),Журавль в небе
+128,Michel Negroponte,None,$10;622,1h 27m(87 min),Jupiter's Wife
+126,Peter MacDonald,$17;000;000 (estimated),None,1h 35m(95 min),Бесконечная история 3
+125,David O. Russell,$7;000;000 (estimated),$14;702;438,1h 32m(92 min),Не будите спящую собаку
+123,Wong Kar-Wai,None,$3;279;695,1h 42m(102 min),Чyнгкингский экспресс
+122,Reginald Hudlin,$42;000;000 (estimated),$131;052;444,1h 57m(117 min),Бумеранг
+121,John N. Smith,None,None,1h 33m(93 min),Мальчики святого Винсента
+119,Andrew Davis,$35;000;000 (estimated),$3;150;170,2h 15m(135 min),Один из двух
+118,Eric Schaeffer,$5;000;000 (estimated),$2;420;162,1h 32m(92 min),Если Люси упадет
+117,Benjamin Ross,None,$536;825,1h 39m(99 min),Настольная книга молодого отравителя
+116,Jon Blair,None,$1;310;200,1h 57m(117 min),Вспоминая Анну Франк
+113,Barbet Schroeder,$35;000;000 (estimated),$8;797;839,1h 48m(108 min),До и после
+112,Stanley Tong,$7;500;000 (estimated),$32;392;680,1h 44m(104 min),Разборка в Бронксе
+111,Martin Scorsese,$1;300;000 (estimated),$28;979;798,1h 54m(114 min),Таксист
+110,Mel Gibson,$72;000;000 (estimated),$213;216;216,2h 58m(178 min),Храброе сердце
+108,Milton Moses Ginsberg; Robert Leacock,None,$28;672,1h 35m(95 min),Catwalk
+107,Brian Henson,None,$34;327;766,1h 39m(99 min),Остров сокровищ Маппетов
+106,Doris Dörrie,None,None,1h 44m(104 min),Никто меня не любит
+105,Clint Eastwood,$24;000;000 (estimated),$182;016;617,2h 15m(135 min),Мосты округа Мэдисон
+104,Dennis Dugan,$12;000;000 (estimated),$41;422;354,1h 32m(92 min),Счастливчик Гилмор
+103,John Dahl,$18;000;000 (estimated),$2;821;671,1h 57m(117 min),Незабываемое
+102,Nick Castle,None,$12;825;141,1h 36m(96 min),Господин Ошибка
+101,Wes Anderson,$7;000;000 (estimated),$560;069,1h 31m(91 min),Бутылочная ракета
+100,Harold Becker,$40;000;000 (estimated),$20;340;204,1h 51m(111 min),Мэрия
+99,Nick Broomfield,None,$34;402,1h 46m(106 min),Heidi Fleiss: Hollywood Madam
+97,Mathieu Kassovitz,€2;590;000 (estimated),$762;618,1h 38m(98 min),Ненависть
+96,Kenneth Branagh,None,$469;571,1h 39m(99 min),Зимняя сказка
+95,John Woo,$50;000;000 (estimated),$150;270;147,1h 48m(108 min),Сломанная стрела
+94,Ted Demme,None,$10;597;759,1h 52m(112 min),Красивые девушки
+93,Wes Craven,$20;000;000 (estimated),$19;751;736,1h 40m(100 min),Вампир в Бруклине
+92,Stephen Frears,$47;000;000 (estimated),$12;379;402,1h 48m(108 min),Мэри Райли
+89,John Badham,$33;000;000 (estimated),$8;175;346,1h 29m(89 min),В последний момент
+88,Penelope Spheeris,None,$32;417;995,1h 27m(87 min),Паршивая овца
+87,Ken Kwapis,None,$9;871;065,1h 28m(88 min),Появляется Данстон
+86,Ridley Scott,$38;000;000 (estimated),$10;292;300,2h 9m(129 min),Белый шквал
+85,Philip Haas,$4;997;987 (estimated),$3;414;301,1h 56m(116 min),Ангелы и насекомые
+83,Tim Reid,None,$2;291;255,1h 55m(115 min),Once Upon a Time... When We Were Colored
+82,Marleen Gorris,£1;500;000 (estimated),$4;249;321,1h 42m(102 min),Антония
+81,Gary Fleder,$7;000;000 (estimated),$529;766,1h 55m(115 min),Чем заняться мертвецу в Денвере
+80,Jafar Panahi,$150;000 (estimated),$924;940,1h 25m(85 min),Белый шар
+79,Brian Gibson,$44;000;000 (estimated),$22;754;725,1h 58m(118 min),Присяжная
+78,Sean Penn,$9;000;000 (estimated),$868;979,1h 51m(111 min),Постовой на перекрестке
+77,Susanne Ofteringer,None,$306;691,1h 10m(70 min),Nico Icon
+76,Christian Duguay,$20;000;000 (estimated),$5;711;695,1h 48m(108 min),Крикуны
+75,Steve Miner,$15;000;000 (estimated),$2;042;530,1h 30m(90 min),Большие парни
+74,Michael Goldenberg,None,$27;315;527,1h 27m(87 min),Постель из роз
+73,Claude Lelouch,None,$740;048,2h 55m(175 min),Отверженные
+72,Noah Baumbach,None,$718;490,1h 36m(96 min),Забыть и вспомнить
+71,Andrew Sipes,$50;000;000 (estimated),$11;534;477,1h 31m(91 min),Чeстная игра
+70,Robert Rodriguez,$19;000;000 (estimated),$25;839;496,1h 48m(108 min),От заката до рассвета
+69,F. Gary Gray,$3;500;000 (estimated),$28;215;918,1h 31m(91 min),Пятница
+68,Josiane Balasko,None,$1;026;646,1h 44m(104 min),Французский твист
+66,Farhad Mann,$15;000;000 (estimated),$2;409;225,1h 33m(93 min),Газонокосильщик 2: За пределами киберпространства
+65,Jason Bloom,$15;000;000 (estimated),$13;427;615,1h 28m(88 min),Био-Дом
+64,Bill Bennett,None,$10;658;278,1h 36m(96 min),Украденные сердца
+63,Paris Barclay,$3;800;000 (estimated),$20;949;601,1h 29m(89 min),Не грози южному централу; попивая сок у себя в квартале
+62,Stephen Herek,$23;000;000 (estimated),$106;269;971,2h 24m(144 min),Опус мистера Холланда
+61,John Schlesinger,$20;000;000 (estimated),$26;877;589,1h 41m(101 min),Око за око
+60,Frank Oz,$45;000;000 (estimated),$35;656;131,1h 36m(96 min),Индеец в шкафу
+58,Michael Radford,$3;000;000 (estimated),$21;901;950,1h 48m(108 min),Почтальон
+57,Jodie Foster,$20;000;000 (estimated),$17;519;169,1h 43m(103 min),Домой на праздники
+55,Ulu Grosbard,None,$1;110;104,1h 55m(115 min),Джорджия
+54,Holly Goldberg Sloan,$12;000;000 (estimated),$17;736;619,1h 40m(100 min),Азбука футбола
+53,Gianni Amelio,None,$4;788;331,1h 56m(116 min),Америка
+52,Woody Allen,$15;000;000 (estimated),$6;468;498,1h 35m(95 min),Великая Афродита
+50,Bryan Singer,$6;000;000 (estimated),$23;342;724,1h 46m(106 min),Подозрительные лица
+49,Patricia Rozema,None,$919;671,1h 34m(94 min),Когда наступает ночь
+48,Mike Gabriel; Eric Goldberg,$55;000;000 (estimated),$346;079;773,1h 21m(81 min),Покахонтас
+47,David Fincher,$33;000;000 (estimated),$328;983;304,2h 7m(127 min),Семь
+46,Jocelyn Moorhouse,$10;000;000 (estimated),$41;200;020,1h 57m(117 min),Лоскутное одеяло
+45,Gus Van Sant,$20;000;000 (estimated),$21;287;694,1h 46m(106 min),Умереть во имя
+44,Paul W.S. Anderson,$18;000;000 (estimated),$122;195;920,1h 41m(101 min),Смертельная битва
+43,Michael Hoffman,$19;000;000 (estimated),$4;005;941,1h 57m(117 min),Королевская милость
+42,Albert Hughes; Allen Hughes,$10;000;000 (estimated),$24;147;179,1h 59m(119 min),Мертвые президенты
+41,Richard Loncraine,£6;000;000 (estimated),$2;748;518,1h 44m(104 min),Ричард III
+40,Darrell Roodt,None,$670;727,1h 46m(106 min),Два цвета времени
+39,Amy Heckerling,$12;000;000 (estimated),$56;781;671,1h 37m(97 min),Бестолковые
+38,Andy Tennant,None,$19;474;589,1h 41m(101 min),Двое: Я и моя тень
+36,Tim Robbins,$11;000;000 (estimated),$39;363;635,2h 2m(122 min),Мертвец идет
+34,Chris Noonan,$30;000;000 (estimated),$254;134;910,1h 31m(91 min),Бэйб: Четвероногий малыш
+32,Terry Gilliam,$29;000;000 (estimated),$168;839;459,2h 9m(129 min),12 обезьян
+31,John N. Smith,$23;000;000 (estimated),$179;519;401,1h 39m(99 min),Опасные умы
+30,Yimou Zhang,None,$2;086;101,1h 48m(108 min),Шанхайская триада
+29,Marc Caro; Jean-Pierre Jeunet,$18;000;000 (estimated),$1;784;338,1h 52m(112 min),Город потерянных детей
+28,Roger Michell,£1;000;000 (estimated),$5;269;757,1h 43m(103 min),Доводы рассудка
+27,Lesli Linka Glatter,None,$37;591;674,1h 42m(102 min),Сейчас и тогда
+26,Oliver Parker,$11;000;000 (estimated),$2;844;379,2h 3m(123 min),Отелло
+25,Mike Figgis,$3;600;000 (estimated),$32;029;928,1h 51m(111 min),Покидая Лас-Вегас
+24,Victor Salva,$9;500;000 (estimated),$30;862;156,1h 51m(111 min),Пудра
+23,Richard Donner,$50;000;000 (estimated),$30;303;072,2h 13m(133 min),Наёмные убийцы
+22,Jon Amiel,$20;000;000 (estimated),$32;051;917,2h 3m(123 min),Имитатор
+21,Barry Sonnenfeld,$30;250;000 (estimated),$115;101;622,1h 45m(105 min),Достать коротышку
+20,Joseph Ruben,$68;000;000 (estimated),$35;431;113,1h 50m(110 min),Денежный поезд
+19,Steve Oedekerk,$30;000;000 (estimated),$212;385;533,1h 30m(90 min),Эйс Вентура 2: Когда зовёт природа
+18,Allison Anders; Alexandre Rockwell; Robert Rodriguez,$4;000;000 (estimated),$4;257;354,1h 38m(98 min),Четыре комнаты
+17,Ang Lee,$16;000;000 (estimated),$134;582;776,2h 16m(136 min),Разум и чувства
+16,Martin Scorsese,$52;000;000 (estimated),$116;112;375,2h 58m(178 min),Казино
+15,Renny Harlin,$98;000;000 (estimated),$10;017;322,2h 4m(124 min),Остров головорезов
+14,Oliver Stone,$44;000;000 (estimated),$13;681;765,3h 12m(192 min),Никсон
+13,Simon Wells,None,$11;349;090,1h 18m(78 min),Балто
+12,Mel Brooks,$30;000;000 (estimated),$10;772;144,1h 28m(88 min),Дракула: Мёртвый и довольный
+11,Rob Reiner,$62;000;000 (estimated),$107;879;496,1h 54m(114 min),Американский президент
+10,Martin Campbell,$60;000;000 (estimated),$352;194;034,2h 10m(130 min),Золотой глаз
+9,Peter Hyams,$35;000;000 (estimated),$64;350;171,1h 51m(111 min),Внeзапная смерть
+8,Peter Hewitt,None,$23;920;048,1h 37m(97 min),Приключения Тома Сойера
+7,Sydney Pollack,$58;000;000 (estimated),$53;696;959,2h 7m(127 min),Сабрина
+6,Michael Mann,$60;000;000 (estimated),$187;436;818,2h 50m(170 min),Схватка
+5,Charles Shyer,$30;000;000 (estimated),$76;594;107,1h 46m(106 min),Отец невесты 2
+4,Forest Whitaker,$16;000;000 (estimated),$81;452;156,2h 4m(124 min),В ожидании выдоха
+3,Howard Deutch,$25;000;000 (estimated),$71;518;503,1h 41m(101 min),Старые ворчуны разбушевались
+2,Joe Johnston,$65;000;000 (estimated),$262;821;940,1h 44m(104 min),Джуманджи
+1,John Lasseter,$30;000;000 (estimated),$399;272;887,1h 21m(81 min),История игрушек
